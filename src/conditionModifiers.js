@@ -1,0 +1,13 @@
+const physical=['Atletismo','Luta','Arremesso','Acrobacia','Cavalgar','Crime','Furtividade','Iniciativa','Pontaria','Pilotagem','Reflexos','Fortitude'];
+const agility=physical.slice(3,11);
+const mental=['Criação','Investigação','Misticismo','Religião','Tecnologia','Medicina','Sobrevivência','Adestramento','Artes','Atuação','Diplomacia','Enganação','Intimidação','Sedução','Percepção','Intuição','Vontade'];
+const all=[...physical,...mental], attack=['Luta','Pontaria','Arremesso'], hands=[...attack,'Crime','Criação','Tecnologia','Medicina','Pilotagem'];
+const rules={
+ 'Agarrado':[-2,attack], 'Caído':[-5,['Luta']], 'Enredado':[-2,attack], 'Comprimido/Esmagado':[-4,agility], 'Abalado':[-2,all], 'Apavorado':[-5,all], 'Distraído':[-1,[...attack,'Reflexos']], 'Determinado':[5,all], 'Fascinado':[-5,['Percepção']], 'Hipotermia':[-3,attack], 'Insolação':[-2,physical], 'Desidratado':[-2,['Fortitude']], 'Faminto':[-2,physical], 'Frustrado':[-2,mental], 'Esmorecido':[-5,mental], 'Desprevenido':[-5,['Reflexos']], 'Debilitado':[-5,physical], 'Fraco':[-2,physical], 'Esgotamento':[-3,[...attack,'Reflexos']], 'Concussão':[-4,[...attack,'Reflexos']], 'Agonia':[-5,all], 'Cego':[-5,physical.filter(x=>x!=='Fortitude')], 'Ofuscado':[-2,[...attack,'Percepção']], 'Surdo':[-5,['Iniciativa']], 'Tontura':[-3,['Reflexos']], 'Assustado':[-2,all], 'Amedrontado':[-2,all], 'Bem alimentado / Saciado':[1,physical], 'Superaquecido':[-2,attack], 'Sem um braço':[-5,hands], 'Sem braços':[-15,[...attack,'Reflexos','Iniciativa']], 'Sem uma perna':[-5,physical]
+};
+const inherited={'Agarrado':['Desprevenido'],'Atordoado':['Desprevenido'],'Surpreendido':['Desprevenido'],'Indefeso':['Desprevenido'],'Inconsciente':['Indefeso'],'Petrificado':['Inconsciente'],'Paralisado':['Indefeso'],'Cego':['Desprevenido'],'Fatigado':['Fraco'],'Exausto':['Debilitado'],'Seco':['Fatigado'],'Carcaça':['Fatigado'],'Muito frio':['Hipotermia'],'Congelamento':['Exausto'],'Exaustão pelo calor':['Exausto']};
+export function conditionSkillModifiers(conditions,skill){
+ const names=new Set(); function add(n){if(names.has(n))return;names.add(n);for(const child of inherited[n]||[])add(child);} for(const item of conditions||[])add(item.name);
+ for(const group of [['Apavorado','Amedrontado','Assustado','Abalado'],['Esmorecido','Frustrado'],['Debilitado','Fraco'],['Sem braços','Sem um braço'],['Sem pernas','Sem uma perna']]){const strongest=group.find(n=>names.has(n));if(strongest)for(const n of group)if(n!==strongest)names.delete(n);}
+ return [...names].filter(n=>rules[n]?.[1].includes(skill)).map(n=>({source:`Condição: ${n}`,value:rules[n][0],reason:'Penalidade ou bônus da condição selecionada'}));
+}

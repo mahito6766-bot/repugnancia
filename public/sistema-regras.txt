@@ -1,0 +1,2233 @@
+# REPUGNÂNCIA
+## Livro de Regras — Regras Gerais e Sobrevivência
+
+Aqui estão as regras de criação de personagem, combate e sobrevivência que usamos no RPG.
+
+---
+
+# 1. Atributos e Testes
+
+Os atributos mostram o que seu personagem consegue fazer. Use o atributo relacionado ao teste que o mestre pedir.
+
+### Atributos
+
+- **Força:** capacidade física, força muscular e potência dos golpes.
+- **Agilidade:** velocidade, coordenação, equilíbrio e reflexos.
+- **Vigor:** resistência física, saúde e capacidade de suportar ferimentos.
+- **Intelecto:** conhecimento, raciocínio e capacidade de resolver problemas.
+- **Carisma:** influência, comunicação, personalidade e capacidade de convencer outras pessoas.
+
+### Testes de Atributo
+
+Quando uma ação depende diretamente de uma capacidade física ou mental, realize:
+
+**1d20 + Atributo**
+
+Exemplo: um personagem com Força 3 realiza um teste de Força rolando `1d20 + 3`.
+
+### Testes de Perícia
+
+As perícias mostram o que seu personagem sabe fazer.
+
+Quando realizar um teste de perícia, role:
+
+**1d20 + Perícia + Atributo relacionado**
+
+Exemplo: para realizar um teste de Atletismo, o jogador rola:
+
+`1d20 + Atletismo + Força`
+
+O resultado precisa atingir a DT que o mestre definir.
+
+### Níveis de Treinamento
+
+O treinamento determina quantos dados adicionais o personagem recebe ao realizar testes de perícia.
+
+- **Treinado:** +1 dado.
+- **Especialista:** +2 dados.
+- **Veterano:** +3 dados.
+
+Exemplo: um personagem com treinamento Veterano em Atletismo rola `4d20 + Atributo + Perícia`.
+
+Algumas perícias exigem treinamento para serem utilizadas, como Medicina, Crime, Pilotagem e Cavalgar. Sem o treinamento necessário, o personagem não pode realizar esses testes.
+
+---
+
+# 2. Distribuição de Atributos
+
+Durante a criação do personagem, escolha uma das duas formas de determinar seus atributos.
+
+### Distribuição Manual
+
+Receba **5 pontos** para distribuir entre os atributos.
+
+- Cada ponto pode ser colocado em qualquer atributo.
+- É permitido colocar no máximo 2 pontos em um único atributo.
+
+### Rolagem de Dados
+
+Role `4d6` para cada atributo e descarte o menor resultado.
+
+Repita o processo até determinar todos os cinco atributos.
+
+Comando de referência: `5#4d6d1`.
+
+### Tabela de Modificadores
+
+Após determinar os valores dos atributos, consulte a tabela para descobrir o modificador correspondente.
+
+| Valor do atributo | Modificador |
+|---|---:|
+| 7 ou menos | -2 |
+| 8 a 9 | -1 |
+| 10 a 11 | 0 |
+| 12 a 13 | +1 |
+| 14 a 15 | +2 |
+| 16 a 17 | +3 |
+| 18 | +4 |
+
+---
+
+# 3. Valores Básicos do Personagem
+
+Todo personagem começa com os seguintes valores, que podem ser modificados por atributos, habilidades, equipamentos e outras características.
+
+- **Inventário:** 6 + Força.
+- **Deslocamento:** 6 metros.
+- **Defesa (DF):** 6 + Agilidade + bônus.
+- **Sucatas:** moeda principal do RPG, utilizada para compras, trocas, reparos e fabricação de equipamentos.
+
+---
+
+# 4. Vida, Morte e Ferimentos
+
+A Vida (PV) representa a resistência física do personagem. Ao sofrer dano, reduza seus pontos de vida de acordo com o valor recebido.
+
+### Morrendo
+
+Quando seus PV chegam a 0, o personagem entra no estado **Morrendo**.
+
+Nesse estado, começa a marcar suas três caixas de morte. Cada caixa representa uma rodada.
+
+- Se todas as três caixas forem preenchidas antes de receber ajuda, o personagem morre.
+- Ser retirado do estado Morrendo não apaga as caixas já marcadas.
+- Cada caixa só pode ser recuperada após o período de recuperação correspondente.
+
+### Recuperação das Caixas de Morte
+
+| Caixa | Tempo de recuperação |
+|---|---:|
+| 1ª caixa | 2 dias |
+| 2ª caixa | 4 dias |
+| 3ª caixa | 6 dias |
+
+As caixas são recuperadas uma por vez.
+
+### Morte Instantânea
+
+Se um ataque causar dano igual ou superior ao dobro da Vida máxima do personagem, mesmo após reduções de dano, ele morre instantaneamente.
+
+Essa regra ignora habilidades passivas, ativas e outros efeitos que normalmente impediriam a morte.
+
+---
+
+# 5. Ferimentos Graves e Perda de Membros
+
+Ataques muito fortes podem causar ferimentos permanentes, quebrar ossos ou arrancar membros.
+
+A possibilidade depende do tipo de arma utilizada e da porcentagem da Vida máxima atingida pelo ataque.
+
+### Cortantes
+
+- **30% da Vida máxima:** podem arrancar um membro.
+
+### Impacto
+
+- **20% da Vida máxima:** podem quebrar um membro.
+- **60% da Vida máxima:** podem arrancar ou quebrar um membro.
+
+### Perfurantes
+
+- Não arrancam membros.
+
+### Armas de Fogo
+
+Um acerto crítico pode causar cegueira em um olho caso o ataque cause dano equivalente a pelo menos 70% da Vida máxima do alvo.
+
+### Penalidades por Perda de Membros
+
+**Perda de um braço**
+- -5 em testes de ataque.
+- -5 em testes que exijam o uso das mãos.
+
+**Perda dos dois braços**
+- Não consegue segurar objetos ou utilizar armas normalmente.
+- Recebe -15 em combate.
+- Não pode utilizar magias que exijam gestos com as mãos, conforme decisão do Mestre.
+
+**Perda de uma perna**
+- Deslocamento reduzido pela metade.
+- Capacidade de carga reduzida pela metade.
+- -5 em testes físicos determinados pelo Mestre.
+
+**Perda das duas pernas**
+- Não consegue andar.
+- Pode carregar apenas 5 itens.
+- Cada item pode ter peso máximo 1.
+
+---
+
+# 6. Sanidade
+
+A Sanidade representa a estabilidade mental do personagem diante dos horrores do mundo.
+
+Eventos traumáticos, cadáveres, criaturas sobrenaturais e situações extremas podem causar perda de Sanidade.
+
+Quando o personagem é exposto a uma situação perturbadora, o Mestre pode exigir um teste de resistência.
+
+### Resultados do Teste
+
+- **Sucesso na DT:** perde metade do dano de Sanidade.
+- **1 natural:** perde o dobro do dano de Sanidade.
+- **Falha por 5 ou mais:** recebe +1 dado de dano de Sanidade para cada 5 pontos abaixo da DT.
+- **Sucesso por 5 ou mais:** reduz 1 dado de dano de Sanidade para cada 5 pontos acima da DT.
+
+### Estágios de Sanidade
+
+A porcentagem de Sanidade restante determina os efeitos mentais do personagem.
+
+| Sanidade | Estado | Efeitos |
+|---|---|---|
+| 70% | Inquietação | -2 nos testes e +2 de dano nos ataques. |
+| 50% | Instabilidade | -4 nos testes e +4 de dano nos ataques. |
+| 20% | Colapso Mental | -8 nos testes e +8 de dano nos ataques. |
+| 0% | Loucura | -12 nos testes e +12 de dano nos ataques. |
+| Negativa | Irrecuperável | -20 nos testes e +20 de dano nos ataques. |
+
+### Loucura — 0% de Sanidade
+
+Ao chegar a 0% de Sanidade, o personagem recebe uma condição mental permanente, que só pode ser tratada por meio de sessões extensas de terapia.
+
+Além disso, seu PE máximo é reduzido em 50%.
+
+### Irrecuperável — Sanidade Negativa
+
+Quando a Sanidade fica negativa, o personagem atinge um estado mental irreversível.
+
+- A condição mental não pode ser revertida.
+- Sua Sanidade não pode ultrapassar 50% novamente, mesmo com tratamentos.
+
+---
+
+# 7. Fome e Sede
+
+Fome e Sede representam as necessidades básicas de sobrevivência.
+
+Ambas aumentam com a passagem do tempo e podem piorar devido ao esforço físico, clima e condições ambientais.
+
+### Aumento por Período
+
+O Mestre aumenta os níveis de Fome e Sede conforme o período do dia:
+
+- **Manhã:** +1 Fome e +1 Sede.
+- **Tarde:** +1 Fome e +1 Sede.
+- **Noite:** +1 Fome e +1 Sede.
+
+Consumir alimentos ou água reduz os respectivos níveis.
+
+### Alimentação
+
+As rações representam a quantidade de alimento necessária para sobreviver.
+
+- **1 ração:** alimento suficiente para um dia de uma criatura de tamanho 1.
+- **1/2 ração:** alimento suficiente para metade de um dia.
+- Cada metade de uma refeição reduz 1 estágio de Fome.
+- Uma refeição de 1/2 ração reduz 2 estágios de Fome.
+
+### Consumo de Água
+
+Uma criatura de tamanho 1 precisa consumir, no mínimo, **1 galão americano de água por dia**.
+
+### Necessidade de Alimentação por Tamanho
+
+- **Tamanho 1/4:** precisa de apenas um quarto da alimentação de um humano.
+- **Tamanho 1/2:** precisa de metade da alimentação de um humano.
+- **Tamanho 1:** corresponde à necessidade alimentar de um humano.
+- **Tamanho 2:** precisa do dobro da alimentação de um humano.
+
+### Estágios de Fome e Sede
+
+| Estágio | Estado | Efeito |
+|---|---|---|
+| 1 | Bem alimentado / Saciado | +1 nos testes físicos. |
+| 2 | Ok | Sem bônus ou penalidades. |
+| 3 | Faminto | Sem bônus ou penalidades. |
+| 4 | Sedento | Recebe Azar nos testes. |
+| 5 | Seco | Fica Fatigado. |
+| 6 | Carcaça | Fica Fatigado e entra no estado Morrendo. |
+
+### Recuperação
+
+Ao consumir comida ou água suficiente para diminuir os estágios, o personagem também perde as condições de Fome e Fadiga correspondentes, desde que saia dos estágios 5 ou 6.
+
+Permanecer nos estágios 5 ou 6 representa risco de morte.
+
+### Morte por Privação
+
+- **Sem água:** após 3 + Vigor dias, o personagem começa a morrer.
+- **Sem comida:** após 7 + Vigor semanas, o personagem começa a morrer.
+
+---
+
+# 8. Temperatura e Clima
+
+A temperatura representa o impacto das condições climáticas sobre o corpo do personagem.
+
+Seus valores variam de -3 a +3.
+
+| Valor | Condição |
+|---|---|
+| -3 | Frio extremo |
+| -2 | Frio intenso |
+| -1 | Frio leve |
+| 0 | Temperatura estável |
+| +1 | Calor leve |
+| +2 | Calor intenso |
+| +3 | Calor extremo |
+
+A temperatura pode mudar em 1 ponto a cada período do dia — manhã, tarde e noite — conforme o clima da região.
+
+## 8.1. Efeitos do Frio
+
+O frio aumenta o gasto de energia e pode causar danos físicos e mentais.
+
+### -1 — Resfriado
+- +1 Fome por período.
+- -1% de Sanidade por período.
+
+### -2 — Muito Frio
+- +1 Fome por período.
+- -1% de Sanidade por período.
+- Recebe Hipotermia.
+- Fica Lento.
+
+### -3 — Congelamento
+- +2 Fome por período.
+- -2% de Sanidade por período.
+- Perde 1d6 PV por período.
+- Fica Lento, Exausto e Confuso.
+- Perde 1 membro por período devido ao congelamento, começando pelas pernas e depois pelos braços.
+
+## 8.2. Efeitos do Calor
+
+O calor aumenta a desidratação e dificulta a regulação da temperatura corporal.
+
+### +1 — Superaquecido
+- -2 em testes de ataque.
+- +2 Sede por período.
+- -2% de Sanidade por período.
+
+### +2 — Insolação
+- -5 em testes de ataque.
+- +2 Sede por período.
+- -5% de Sanidade por período.
+- Perde 1d4 PV por período.
+- Recebe a condição Insolação.
+
+### +3 — Exaustão pelo Calor
+- Fica Exausto.
+- +3 Sede por período.
+- -8% de Sanidade por período.
+- Perde 1d6 PV por período.
+
+## 8.3. Penalidades Adicionais por Região
+
+Além dos efeitos da temperatura, algumas regiões aumentam o consumo de recursos.
+
+### Regiões Frias
+- **Manhã:** +1 Fome.
+- **Tarde:** +1 Fome.
+- **Noite:** +2 Fome.
+
+### Regiões Quentes
+- **Manhã:** +1 Fome.
+- **Tarde:** +1 Fome e +2 Água.
+- **Noite:** sem penalidade adicional.
+
+---
+
+# 9. Determinação
+
+Determinação é um recurso acumulado quando o personagem realiza ações épicas, corajosas ou extremamente arriscadas.
+
+Os pontos podem ser gastos para realizar feitos extraordinários e mudar o resultado de situações importantes.
+
+### Gastos de Determinação
+
+| Efeito | Custo |
+|---|---:|
+| Repetir um dado | 3 pontos |
+| Anular uma ação | 7 pontos |
+| Causar dano máximo | 2 pontos |
+| Garantir um sucesso | 4 pontos |
+| Colocar-se na frente de um ataque | 1 ponto |
+
+---
+
+# 10. Descanso e Recuperação
+
+Descansar permite recuperar PV, PM, PE e Sanidade.
+
+A quantidade recuperada depende da duração e da qualidade do local onde o personagem descansa.
+
+### Qualidade do Descanso
+
+| Qualidade | Recuperação |
+|---|---|
+| Precário | 1/4 dos PV e +1% de Sanidade. |
+| Moderado | 1/4 dos PV, PM e PE, além de +1% de Sanidade. |
+| Bom | 1/2 dos PV, PM e PE, além de +2% de Sanidade. |
+| Luxuoso | Recupera todos os PV, PM e PE, além de +5% de Sanidade. |
+
+### Descanso Luxuoso Aprimorado
+
+Quando uma habilidade ou efeito melhora a qualidade do descanso em uma categoria, a recuperação é calculada considerando a nova qualidade.
+
+Em um local que já seja Luxuoso, o personagem:
+
+- Recupera todos os recursos.
+- Recebe temporariamente +1/2 dos PV, PM e PE máximos.
+- Recupera 9% de Sanidade.
+
+## 10.1. Atividades Durante o Intervalo
+
+Durante os intervalos, o personagem pode realizar atividades. Cada atividade consome 4 horas.
+
+- **Treino:** recebe +1d6 em um teste de atributo físico escolhido.
+- **Leitura:** recebe +1d6 em um teste de Inteligência escolhido.
+- **Luta e Mira:** recebe +1d6 em um teste de acerto escolhido.
+- **Masturbação:** recupera 1% de Sanidade.
+- **Atividade em Conjunto:** conversar, jogar, cozinhar ou interagir com outros personagens recupera +2% de Sanidade por participante.
+
+Os bônus de atividades são aplicados apenas no primeiro teste correspondente.
+
+---
+
+# 11. Atividade Íntima
+
+Durante um descanso curto ou longo, o personagem pode realizar uma atividade íntima com outro jogador ou NPC.
+
+A atividade consome:
+- 1 ponto de Fome.
+- 1 ponto de Sede.
+
+Também exige um teste de Sedução, com DT 18 para ambos os participantes.
+
+### Sucesso
+
+O personagem recebe:
+
+- **PV:** +1d4. Pontos excedentes tornam-se temporários.
+- **Sanidade:** +1d10. Pontos excedentes tornam-se temporários.
+- **PE:** +1d4.
+- **PM:** +1d2.
+- **Temperatura:** +1.
+
+### Falha
+
+O personagem recebe apenas:
+
+- **Sanidade:** +1d4.
+- **PE:** +1.
+- **Condição:** Frustrado.
+
+O uso excessivo dessa atividade pode resultar em uma condição mental determinada pelo Mestre.
+
+### Proteção e Riscos
+
+- **Sem proteção:** existe risco de contrair doenças sexualmente transmissíveis caso o parceiro esteja infectado.
+- **Com proteção:** realize um teste de Sorte (DT 5). Em caso de falha, a proteção rasga.
+- **Sem proteção e com parceiro de gênero oposto:** realize um teste de Sorte (DT 15), representando o risco de gravidez.
+
+### Modificador de Sedução
+
+O sistema original determina uma rolagem de 2d20 para personagens masculinos. Some os resultados e consulte a tabela para descobrir o modificador aplicado ao teste de Sedução.
+
+| Resultado | Modificador |
+|---|---|
+| 1–5 | -5 em Sedução |
+| 6–9 | -3 em Sedução |
+| 10–15 | +1 em Sedução |
+| 16–19 | +3 em Sedução |
+| 20–24 | +3 em Sedução |
+| 25 | +5 em Sedução e -2 em Sorte |
+| 26–29 | +10 em Sedução e -3 em Sorte |
+| 30–35 | +14 em Sedução, -5 em Sorte e -1d2 PV no passivo |
+| 36–40 | +18 em Sedução, -7 em Sorte e -1d4 PV no passivo |
+
+Personagens que nunca tiveram relações íntimas recebem -5 em testes de Sedução durante sua primeira experiência.
+
+### Primeira Experiência
+
+Personagens femininas recebem:
+- +1 temporário em Carisma e Vigor durante 1 dia.
+- +1 dado em testes de Sanidade.
+
+### Gravidez
+
+Caso uma personagem engravide, passa a sofrer alterações e condições ao longo da gestação.
+
+**Após 2 meses:**
+- Precisa consumir o dobro de alimentos.
+- Recebe a condição Enjoada uma vez por dia.
+- Sofre penalidades em testes de Força.
+
+**Após 5 meses:**
+- Um ataque direto à barriga pode causar a perda do bebê.
+- Caso isso aconteça, recebe as condições Sangramento, Depressivo e Apavorado.
+
+**Complicações:** caso ocorra a perda do bebê, a personagem precisará de atendimento adequado. Sem tratamento, poderá sofrer uma hemorragia grave e morrer.
+
+---
+
+# 12. Condições e Status
+
+As condições representam efeitos físicos, mentais e ambientais que alteram o desempenho do personagem.
+
+### Regras Gerais
+
+- Condições iguais não se acumulam; prevalece a mais severa.
+- Condições prolongadas podem exigir tratamento.
+- Condições evoluídas substituem as anteriores.
+
+## 12.1. Condições de Movimento e Combate
+
+**Agarrado:** fica Desprevenido e Imóvel, recebe -2 em ataques e só pode utilizar armas leves. Ataques à distância têm 50% de chance de atingir o alvo errado.
+
+**Caído:** recebe -5 na Defesa contra ataques corpo a corpo e +5 na Defesa contra ataques à distância. Também recebe -5 em ataques corpo a corpo e fica com deslocamento de 1,5 m.
+
+**Enredado:** fica Lento, Vulnerável e recebe -2 em ataques.
+
+**Imóvel:** deslocamento reduzido a 0 m.
+
+**Lento:** deslocamento reduzido pela metade. Não pode correr ou investir.
+
+**Comprimido/Esmagado:** recebe -4 em Destreza, tem deslocamento reduzido pela metade e sofre +5 de dano físico recebido.
+
+**Sufocado:** só pode realizar uma Ação ou Movimento por turno. Sofre 1d4 de dano não letal por turno e pode ficar Inconsciente ao falhar em um teste de Vigor (DT 25).
+
+**Petrificado:** fica Inconsciente e recebe RD 8.
+
+**Paralisado:** fica Imóvel, Indefeso e só pode realizar ações mentais.
+
+**Sobrecarregado:** recebe -5 na penalidade de armadura e -3 m de deslocamento.
+
+**Exposto:** todos os inimigos recebem Vantagem para atacar o personagem até o próximo turno dele.
+
+## 12.2. Condições Mentais e Emocionais
+
+**Abalado:** recebe -2 em perícias. Ao receber novamente, fica Apavorado.
+
+**Apavorado:** recebe -5 em perícias e não pode se aproximar voluntariamente da fonte do medo.
+
+**Confuso:** role 1d6 no início do turno:
+- 1: move-se em direção aleatória, determinada por 1d8.
+- 2–3: não realiza ações.
+- 4–5: ataca a criatura mais próxima ou a si mesmo.
+- 6: a condição termina.
+
+**Distraído:** recebe -1 em ataques e reações.
+
+**Determinado:** recebe +5 em testes e resistências.
+
+**Enlouquecido:** só pode atacar. Não pode se defender ou realizar ações táticas.
+
+**Fascinado:** recebe -5 em Percepção e não realiza ações além de observar o alvo. Termina ao sofrer uma ação hostil ou perder contato visual.
+
+**Ódio:** só pode realizar ações ofensivas. Recebe +3 de dano corpo a corpo, mas -2 na Defesa. Dura 1d4 turnos.
+
+**Paranoico:** deve utilizar uma ação para Procurar a cada turno. Não pode receber cura ou bônus de aliados.
+
+**Pânico:** só pode Recuar. Se ficar encurralado, realiza um teste de Vontade; se falhar, fica Atordoado.
+
+**Desesperado:** não pode usar habilidades de suporte ou defesa. Só pode atacar ou fugir.
+
+**Euforia:** ignora dor e penalidades de ferimentos, mas recebe +50% de dano.
+
+**Traumatizado:** ao sofrer dano, realiza um teste de Vontade. Se falhar, fica Atordoado por 1 turno.
+
+**Frustrado:** recebe -2 em testes de Inteligência, Sabedoria e Carisma, além de perícias relacionadas. Ao receber novamente, fica Esmorecido.
+
+**Esmorecido:** recebe -5 em testes de Inteligência, Sabedoria e Carisma, além de perícias relacionadas.
+
+**Aterrorizado:** deve fugir da fonte do medo. Se ficar encurralado, fica Paralisado.
+
+## 12.3. Condições de Controle e Ação
+
+**Silenciado:** não pode falar nem utilizar habilidades que dependam de fala.
+
+**Atordoado:** fica Desprevenido e não pode realizar ações.
+
+**Pasmo:** não pode realizar ações.
+
+**Desprevenido:** recebe -5 na Defesa e em Reflexos. Também fica desprevenido contra inimigos que não possa perceber.
+
+**Surpreendido:** fica Desprevenido e não pode realizar ações.
+
+**Inconsciente:** fica Indefeso e incapaz de realizar ações ou reações. Um aliado pode acordá-lo com uma ação padrão.
+
+**Indefeso:** fica Desprevenido, sofre -10 na Defesa, falha automaticamente em testes de Reflexos e pode receber golpes de misericórdia.
+
+## 12.4. Condições de Fraqueza e Cansaço
+
+**Debilitado:** recebe -5 em testes de Força, Destreza e Constituição, além de perícias relacionadas. Se receber novamente, fica Inconsciente.
+
+**Fraco:** recebe -2 em testes de Força, Destreza e Constituição, além de perícias relacionadas. Se receber novamente, fica Debilitado.
+
+**Fatigado:** fica Fraco e Vulnerável. Se receber novamente, fica Exausto.
+
+**Exausto:** fica Debilitado, Lento e Vulnerável. Se receber novamente, fica Inconsciente.
+
+**Esgotamento:** recebe -3 em ataques e reações. Fora de combate, perde 1 PV por hora se não descansar.
+
+**Concussão:** recebe -4 em ataques e reações. Após 3 turnos, realiza um teste; se falhar, fica Inconsciente.
+
+**Ferido:** está com metade da Vida ou menos.
+
+**Estado Crítico:** seu próximo ataque causa dano máximo.
+
+## 12.5. Ferimentos e Contaminações
+
+**Fratura:** recebe -10 PV máximos. Movimentar o membro fraturado pode provocar sangramento.
+
+**Sangrando:** no início do turno, realiza um teste de Constituição (CD 15). Se falhar, perde 1d6 PV e continua sangrando. Se passar, remove a condição.
+
+**Infecção:** um membro está infectado. Recebe -1 em testes relacionados a ele e sofre 1d3 de dano sempre que o movimentar.
+
+**Contaminado:** se não for tratado em 24 horas, evolui para Infecção.
+
+**Veneno:** perde 2 PV por turno ou 2 PV por hora fora de combate. Descansar sem tratamento pode causar morte.
+
+**Doente:** sofre os efeitos da doença contraída.
+
+**Parasitas:** perde 2 pontos de Vida máxima por dia.
+
+**Enfraquecimento Vital:** Vida máxima reduzida em 20%.
+
+**Náusea:** ao falhar em um teste relacionado à Fome, vomita e sofre -2 nas rolagens.
+
+**Enjoado:** só pode realizar uma ação padrão ou de movimento por rodada.
+
+**Agonia:** recebe -5 em todas as ações até receber tratamento ou cura.
+
+## 12.6. Condições Sensoriais
+
+**Cego:** fica Desprevenido e Lento. Não pode observar por Percepção, recebe -5 em perícias baseadas em Força ou Destreza e seus alvos recebem Camuflagem Total contra seus ataques.
+
+**Ofuscado:** recebe -2 em ataques e Percepção.
+
+**Surdo:** não pode ouvir por Percepção, recebe -5 em Iniciativa e fica em condição ruim para lançar magias.
+
+**Tontura:** recebe -3 em esquivas e tem 25% de chance de errar uma ação.
+
+## 12.7. Condições de Temperatura
+
+**Hipotermia:** fica Lento, recebe -3 em ataques e perde 1d4 PV por período sem tratamento.
+
+**Insolação:** recebe -2 em testes físicos e perde 1d4 PV por período sem tratamento.
+
+**Desidratado:** recebe -2 em Vigor e perde 1d4 PV por período até receber água.
+
+**Faminto:** recebe -2 em testes físicos e perde 1d4 PV por período até se alimentar.
+
+**Congelado:** perde o turno. Ao receber dano físico, sofre +2 de dano adicional.
+
+## 12.8. Condições de Fogo e Corrosão
+
+**Óleo/Gordura:** recebe -3 em testes de Destreza para evitar quedas e sofre +50% de dano de Fogo/Calor.
+
+**Em Chamas:** sofre 1d6 de dano de Fogo no início de cada turno. Pode gastar uma ação padrão para apagar as chamas ou entrar na água.
+
+**Queimadura:** sofre 1d6 de dano de Fogo por turno.
+
+**Queimadura Profunda:** sofre 1d8 de dano de Fogo por turno e recebe 50% menos cura.
+
+**Corrosão:** armas e armaduras perdem 1 ponto de durabilidade por turno até serem reparadas ou destruídas.
+
+**Ferrugem:** a armadura perde sua Defesa até ser reparada.
+
+## 12.9. Estados complementares
+
+**Morrendo:** Ao chegar a 0 PV, marque uma caixa de morte por rodada. Com três caixas preenchidas antes de receber ajuda, morre. Sair de Morrendo não apaga as marcas.
+
+**Vulnerável:** Recebe -2 na Defesa. (Regra proposta; valor sujeito à confirmação do Mestre.)
+
+**Assustado:** O medo dificulta suas ações. Recebe -2 em perícias, como Abalado; a duração depende da fonte. (Regra proposta.)
+
+**Amedrontado:** Recebe -2 em perícias e evita se aproximar da fonte do medo. (Regra proposta.)
+
+**Azar:** Role um dado adicional no teste e utilize o menor resultado. (Regra proposta.)
+
+**Camuflagem Total:** Não pode ser localizado pela visão; ataques contra você dependem de localizar sua posição e têm 50% de chance de falhar. (Regra proposta.)
+
+**Inquietação:** Com Sanidade em 70% ou menos: -2 nos testes e +2 de dano nos ataques, até atingir um estágio mais severo.
+
+**Instabilidade:** Com Sanidade em 50% ou menos: -4 nos testes e +4 de dano nos ataques, até atingir um estágio mais severo.
+
+**Colapso mental:** Com Sanidade em 20% ou menos: -8 nos testes e +8 de dano nos ataques, até atingir um estágio mais severo.
+
+**Loucura:** Com Sanidade em 0: -12 nos testes, +12 de dano nos ataques e PE máximo reduzido em 50%. Ganha condição mental permanente, tratável com terapia extensa.
+
+**Irrecuperável:** Sanidade negativa: -20 nos testes e +20 de dano nos ataques. A condição é irreversível e a Sanidade não pode ultrapassar 50% novamente.
+
+**Bem alimentado / Saciado:** Estágio 1 de Fome ou Sede: +1 nos testes físicos.
+
+**Ok:** Estágio 2 de Fome ou Sede: sem bônus ou penalidades.
+
+**Sedento:** Estágio 4 de Fome ou Sede: recebe Azar nos testes.
+
+**Seco:** Estágio 5 de Fome ou Sede: fica Fatigado.
+
+**Carcaça:** Estágio 6 de Fome ou Sede: fica Fatigado e Morrendo.
+
+**Resfriado:** Temperatura -1: +1 Fome e -1% Sanidade por período.
+
+**Muito frio:** Temperatura -2: +1 Fome e -1% Sanidade por período; recebe Hipotermia e fica Lento.
+
+**Congelamento:** Temperatura -3: +2 Fome, -2% Sanidade e perde 1d6 PV por período. Fica Lento, Exausto e Confuso. Perde um membro por período, primeiro pernas, depois braços.
+
+**Superaquecido:** Temperatura +1: -2 em ataques, +2 Sede e -2% Sanidade por período.
+
+**Exaustão pelo calor:** Temperatura +3: fica Exausto, +3 Sede, -8% Sanidade e perde 1d6 PV por período.
+
+**Sem um braço:** -5 em ataques e testes que exigem mãos.
+
+**Sem braços:** Não segura objetos ou armas; -15 em combate. Não usa magias que exigem mãos, conforme o Mestre.
+
+**Sem uma perna:** Metade do deslocamento e da capacidade de carga; -5 em testes físicos definidos pelo Mestre.
+
+**Sem pernas:** Não consegue andar; carrega no máximo 5 itens, cada um com peso máximo 1.
+
+**Cegueira em um olho:** Perda da visão de um olho. Pode ocorrer com crítico de arma de fogo que cause pelo menos 70% da Vida máxima. Penalidades específicas não definidas.
+
+**Morto:** Morte após preencher as três caixas de morte ou sofrer dano igual ou superior ao dobro da Vida máxima após reduções.
+
+---
+
+# 13. Implantes Cibernéticos
+
+Cada implante possui uma bateria própria, medida em cargas. O consumo acontece automaticamente, mesmo fora de combate.
+
+### Regras de Funcionamento
+
+- **Consumo diário:** cada implante gasta a quantidade de cargas indicada pelo seu tipo a cada dia.
+- **Ativação de habilidades:** utilizar uma habilidade do implante consome cargas adicionais.
+- **Bateria vazia:** o implante desliga e perde todos os seus benefícios até ser recarregado.
+- **Recarga:** exige uma bateria carregada.
+- **Sobrecarga:** utilizar uma habilidade sem cargas suficientes pode quebrar o implante e causar dano ao usuário.
+
+### Tipos de Implantes
+
+| Tipo | Carga diária | Capacidade | Dano por sobrecarga | Risco de Psicose |
+|---|---:|---:|---:|---:|
+| Básico | 1 | 10 | 1d4 | +2 |
+| Avançado | 2 | 15 | 1d8 | +4 |
+| Raro | 4 | 20 | 1d12 | +8 |
+| Experimental | 6 | 30 | 1d12 + 1d6 | +10 |
+
+### Pré-requisitos
+
+- **Básico:** nenhum.
+- **Avançado:** Vigor 2.
+- **Raro:** Vigor 5.
+- **Experimental:** Vigor 9.
+
+### Instalação e Substituição de Membros
+
+Implantes que substituem membros podem ser instalados no lugar de membros perdidos ou voluntariamente.
+
+A instalação exige um Inventor ou especialista em Tecnologia e Medicina.
+
+### Sobrecarga
+
+Usar uma habilidade antes de o implante estar recarregado provoca uma sobrecarga.
+
+- O implante quebra.
+- O usuário recebe o dano indicado pelo tipo do implante.
+- O equipamento precisa ser consertado antes de voltar a funcionar.
+- O personagem continua sofrendo as desvantagens da perda de membros enquanto o implante estiver inutilizado.
+
+Implantes instalados em órgãos vitais representam um risco extremo: se pararem de funcionar, o usuário morre.
+
+Se o personagem não cumprir o pré-requisito de um implante, recebe automaticamente o dano indicado quando utilizar a habilidade do equipamento.
+
+### Cyberpsicose
+
+Sempre que utilizar uma habilidade de seus implantes, o personagem deve realizar um teste de Vontade (DT 3).
+
+- **Sucesso:** age normalmente.
+- **Falha:** entra em Cyberpsicose.
+
+Cada implante instalado aumenta a DT de acordo com seu tipo. O primeiro implante não conta para esse aumento.
+
+---
+
+# 14. Deformidades Demoníacas
+
+As deformidades demoníacas são alterações físicas provocadas pela influência de entidades sobrenaturais.
+
+Elas podem surgir devido a:
+
+- Presença de entidades demoníacas.
+- Infecções sobrenaturais.
+- Pactos com criaturas.
+- Experimentos com tecidos infernais.
+- Exposição prolongada à energia de criaturas do outro lado.
+
+Essas alterações podem modificar o corpo, os sentidos e as capacidades do personagem, dependendo da deformidade adquirida.
+
+---
+
+# 15. Fobias e Problemas Psicológicos
+
+Os personagens podem desenvolver fobias e problemas psicológicos conforme enfrentam os horrores do mundo.
+
+Durante a criação do personagem, escolha uma fobia da lista disponível.
+
+Sempre que o personagem chegar a **0 de Sanidade**, ganha uma fobia adicional.
+
+O Mestre pode utilizar essas fobias para criar situações de tensão, medo e consequências durante a campanha.
+
+---
+
+# 16. Consumíveis e Itens de Sobrevivência
+
+Os consumíveis são itens utilizados para recuperar recursos, resistir a condições perigosas ou obter vantagens temporárias.
+
+## 16.1. Medicamentos e Estimulantes
+
+**Adrenalina Sintética — 35 S**
+
+Pequeno injetor contendo um líquido vermelho fluorescente. Concede +2 em testes de Força e Reflexos durante 3 rodadas. Quando o efeito termina, o usuário fica Fatigado por 1 rodada.
+
+**Bálsamo de Carne — 30 S**
+
+Pasta feita de proteínas artificiais, fungos regenerativos e sangue animal. Recupera 2d6 PV, mas deixa uma cicatriz escura no local da aplicação.
+
+**Coagulante Militar — 22 S**
+
+Frasco de gel azul que endurece ao entrar em contato com o sangue. Interrompe sangramentos e recupera 1d4 PV.
+
+**Cápsula Antirradiação — 40 S**
+
+Cápsula preta contendo compostos capazes de neutralizar temporariamente contaminantes. Concede +2 em testes para resistir a efeitos de radiação e contaminação durante uma cena.
+
+**Estimulante Neural — 40 S**
+
+Injeção que acelera a atividade cerebral. Concede +2 em testes de Inteligência e Percepção durante 3 rodadas. Quando termina, o usuário sofre -2 em testes de Percepção por 1 rodada.
+
+**Filtro Pulmonar Líquido — 45 S**
+
+Líquido espesso que reveste temporariamente os pulmões. Concede resistência a gases tóxicos e fumaça durante 1 cena.
+
+**Geleia Regenerativa — 65 S**
+
+Substância translúcida que se movimenta lentamente dentro do recipiente. Recupera 3d4 PV, mas causa uma sensação intensa de coceira e desconforto, além de provocar um sintoma aleatório.
+
+**Oxigênio Artificial — 25 S**
+
+Ampola contendo um composto que permite ao organismo utilizar oxigênio de maneira mais eficiente. O usuário consegue prender a respiração por até 1 cena.
+
+**Sangue Sintético — 45 S**
+
+Bolsa de fluido artificial utilizado para substituir temporariamente o sangue perdido. Recupera 1d6 PV e estabiliza uma criatura Morrendo.
+
+**Soro Antidemônio — 62 S**
+
+Líquido branco desenvolvido para combater a influência demoníaca. Concede +3 em testes de resistência contra efeitos de corrupção demoníaca durante 1 cena.
+
+**Soro de Sobrevivência — 25 S**
+
+Mistura nutritiva concentrada. Elimina temporariamente os efeitos de Fome e Sede por 2 períodos, mas não substitui água e alimentação de verdade.
+
+**Visão de Caçador — 45 S**
+
+Colírio vermelho que modifica temporariamente a percepção visual. Concede visão na penumbra e +2 em testes de Percepção visual durante 1 rodada.
+
+**Vigor de Ferro — 35 S**
+
+Injeção de compostos estimulantes e minerais sintéticos. Concede +2 em testes para resistir à Fadiga durante 1 cena.
+
+## 16.2. Componentes Mágicos
+
+**Cinzas de Possessão — 65 S**
+
+Cinzas coletadas de um corpo possuído. Concede +2 na CD de magias de Encantamento.
+
+**Cristal de Sangue — 35 S**
+
+Pequeno cristal formado pela solidificação de sangue demoníaco. Adiciona +1d6 de dano de Trevas a uma magia que cause dano.
+
+**Dente de Abominação — 75 S**
+
+Dente retirado de uma criatura deformada pelo apocalipse. Aumenta o dano de uma magia em um dado do mesmo tipo.
+
+**Essência de Vácuo — 70 S**
+
+Líquido negro que parece absorver a luz ao redor. Diminui em 1 PM o custo de uma magia de Necromancia.
+
+**Fragmento de Núcleo — 55 S**
+
+Pedaço de cristal tecnológico contaminado por energia sobrenatural. Concede +1 na CD de uma magia arcana.
+
+**Língua de Profeta — 65 S**
+
+Língua ressecada de uma criatura capaz de prever acontecimentos. Concede +2 na CD de magias de Adivinhação.
+
+**Medula Espectral — 65 S**
+
+Composto extraído dos ossos de criaturas incorpóreas. Concede +2 na CD de magias de Ilusão.
+
+**Raiz de Carne — 45 S**
+
+Fragmento vegetal que cresce dentro de cadáveres. Aumenta a cura de uma magia em +1 PV por dado.
+
+## 16.3. Venenos e Substâncias Perigosas
+
+**Ferrugem Vermelha — 45 S**
+
+Líquido corrosivo que reage com tecidos orgânicos. Por contato, causa 2d6 de dano de Ácido.
+
+**Névoa de Pesadelo — 55 S**
+
+Gás arroxeado produzido por fungos contaminados. Por inalação, deixa a vítima Enjoada por 2 rodadas.
+
+**Peçonha Infernal — 65 S**
+
+Veneno produzido a partir de glândulas de criaturas demoníacas. Por contato, causa 1d8 de dano de Trevas e deixa a vítima Debilitada por 1 rodada.
+
+**Soro Paralisante — 61 S**
+
+Líquido transparente que interfere nos movimentos musculares. Por contato, deixa a vítima Lenta por 2 rodadas.
+
+**Toxina de Necrose — 75 S**
+
+Composto negro que deteriora tecidos vivos. Por contato, causa 1d6 de dano de Trevas por rodada durante 3 rodadas.
+
+**Veneno Neurotóxico — 53 S**
+
+Substância experimental que prejudica a coordenação motora. Por contato, impõe -2 em testes de Reflexos durante 3 rodadas.
+
+**Vírus de Carne — 86 S**
+
+Substância biológica contaminada por matéria demoníaca. Por contato, causa 2d6 de dano e deixa a vítima Debilitada por 1 rodada.
+
+**Véu de Silêncio — 45 S**
+
+Gás cinzento que afeta temporariamente a voz. Por inalação, impede a vítima de falar durante 2 rodadas.
+
+---
+
+# 17. Melhorias e Modificações de Equipamentos
+
+As melhorias permitem modificar armas, armaduras, escudos, itens mágicos e equipamentos gerais.
+
+Cada melhoria concede um benefício específico, dependendo do tipo de equipamento.
+
+## 17.1. Melhorias para Armas
+
+**Certeira:** +2 nos testes de ataque.
+
+**Cruel:** +2 nas rolagens de dano.
+
+**Equilibrada:** +2 em testes de manobras.
+
+**Harmonizada:** o custo de habilidades de ataque diminui em 1 PE.
+
+**Maciça:** +1 no multiplicador de crítico.
+
+**Material Especial:** concede os benefícios correspondentes ao material utilizado.
+
+**Mira Telescópica:** aumenta o alcance da arma e das habilidades de ataque furtivo.
+
+**Perigosa:** +2 na margem de ameaça.
+
+**Discreta:** +5 em testes para ocultar a arma e reduz o espaço ocupado em 1.
+
+**Tática:** pode ser sacada como ação livre.
+
+## 17.2. Melhorias para Armas de Fogo
+
+**Calibre Grosso:** aumenta o dano em mais um dado do mesmo tipo.
+
+**Compensador:** anula a penalidade por rajadas.
+
+**Ferrolho Automático:** a arma se torna automática.
+
+**Silenciador:** reduz em 1d20 a penalidade em Furtividade para se esconder após atacar.
+
+**Visão de Calor:** ignora Camuflagem.
+
+## 17.3. Melhorias para Munições
+
+**Dum Dum:** +1 no multiplicador de crítico.
+
+**Explosiva:** aumenta o dano em +2d6.
+
+## 17.4. Melhorias para Armaduras e Escudos
+
+**Sob Medida:** reduz em 2 a penalidade de armadura.
+
+**Delicada:** aplica 1 ponto de Destreza na Defesa.
+
+**Espinhosa (Armadura):** causa dano ao realizar ou manter um agarrão.
+
+**Espinhoso (Escudo):** aumenta o dano causado pelo escudo.
+
+**Material Especial:** concede os benefícios correspondentes ao material utilizado.
+
+**Polida:** +5 na Defesa durante a primeira rodada.
+
+**Reforçada:** +1 na Defesa e +1 na penalidade de armadura.
+
+**Selada:** +1 nos testes de resistência.
+
+## 17.5. Melhorias para Itens Mágicos
+
+**Canalizador:** +1 no limite de PM.
+
+**Energético:** +1d6 no dano de magias.
+
+**Harmonizado:** o custo de uma magia diminui em 1 PM.
+
+**Material Especial:** concede os benefícios correspondentes ao material utilizado.
+
+**Poderoso:** +1 na CD de suas magias.
+
+**Vigilante:** +2 na Defesa.
+
+## 17.6. Melhorias para Itens Gerais
+
+**Aprimorado:** +1 em testes de perícia.
+
+**Banhado a Ouro:** +2 em Diplomacia.
+
+**Cravejado de Gemas:** +2 em Enganação.
+
+**Discreta:** +5 em testes para ocultar o item e reduz o espaço ocupado em 1.
+
+**Macabro:** +2 em Intimidação e -2 em Diplomacia.
+
+---
+
+# 18. Custo das Melhorias
+
+O preço aumenta conforme a quantidade de melhorias já instaladas no equipamento.
+
+Cada nova melhoria exige um investimento maior em Sucatas.
+
+| Melhoria | Custo |
+|---|---:|
+| 1ª melhoria | 50 S |
+| 2ª melhoria | 100 S |
+| 3ª melhoria | 200 S |
+| 4ª melhoria | 400 S |
+| 5ª melhoria | 600 S |
+| 6ª melhoria | 1.000 S |
+| 7ª melhoria | 2.200 S |
+| 8ª melhoria | 4.500 S |
+
+O custo corresponde à posição da melhoria no equipamento. Por exemplo, a terceira melhoria custa 200 S, independentemente de qual melhoria foi escolhida.
+
+
+
+# 1. CLASSES
+
+As classes representam as especialidades e os estilos de combate e sobrevivência de cada personagem. Cada uma oferece atributos, recursos, proficiências, equipamentos e habilidades próprias.
+
+Ao criar seu personagem, escolha uma classe. Ela determinará suas principais capacidades e oferecerá diferentes maneiras de enfrentar os perigos do mundo.
+
+## INVENTOR
+
+**Especialista em tecnologia, fabricação e engenharia.**
+
+O Inventor utiliza conhecimentos técnicos para criar engenhocas, armadilhas, robôs, próteses mecânicas e equipamentos especiais. Sua versatilidade permite resolver problemas e auxiliar o grupo tanto dentro quanto fora de combate.
+
+### Atributos e recursos
+- Dinheiro inicial: 13d4.
+- Atributos: +2 Inteligência e -1 Vigor.
+- Limite de PE e PM por turno: 1 + Inteligência.
+- Proficiências: armas simples.
+- Treinamentos: Criação e Tecnologia, além de 5 perícias adicionais (+ Inteligência).
+- PV iniciais: 12 + Vigor.
+- Sanidade inicial: 76.
+- PE máximos: 4 + Agilidade.
+- PM máximos: 2 + Carisma.
+- Habilidades passivas: 2 espaços.
+- Habilidades ativas: 3 espaços.
+
+### Equipamentos iniciais
+Escolha uma das opções:
+- **Equipamento superior:** recebe 1 item superior de até 60 sucatas.
+- **Alquimia:** recebe 10 itens alquímicos, totalizando até 120 sucatas.
+
+Além disso:
+- Recebe 1 item superior de até 40 sucatas.
+- Pode fabricar itens superiores pagando 50% do preço em sucatas.
+- Recebe materiais e peças para utilizar suas habilidades de fabricação.
+
+### Habilidades
+
+**Passivas**
+- **Inventário Expandido:** aumenta a capacidade do inventário em seu valor de Inteligência.
+- **Estoque de Peças:** permite armazenar componentes mecânicos separadamente. Capacidade igual à Inteligência. Pode gastar 1 PE por rodada para utilizar uma peça como ação livre.
+- **Especialista em Fabricação:** permite fabricar itens superiores com uma melhoria pagando metade do preço.
+- **Combatente Mecânico:** com os pré-requisitos Treinado em Luta e Fortitude, recebe proficiência com armas táticas corpo a corpo e pode utilizar Inteligência no lugar de Força nos ataques e danos corpo a corpo.
+- **Blindagem Especializada:** recebe proficiência com armaduras médias e escudos médios. Pode utilizar Inteligência no lugar de Destreza para calcular a Defesa quando estiver usando armadura.
+- **Alquimia Medicinal:** pode gastar PM, limitados pela Inteligência, para adicionar dados de cura a itens alquímicos medicinais.
+- **Arremesso Alquímico:** permite arremessar itens alquímicos em alcance médio e utilizar Inteligência no cálculo da DT de seus efeitos.
+- **Engenharia Aprimorada:** gastando 1 PM, aumenta em +2 a DT de equipamentos e engenhocas fabricados por você.
+- **Especialização Técnica:** escolha perícias treinadas iguais à Inteligência. Gastando 2 PE, recebe +10 nos testes dessas perícias. Não funciona em ataques.
+- **Modificações Corporais:** permite fabricar e instalar implantes básicos e equipamentos mecânicos diretamente no corpo, pagando metade do custo e possuindo os materiais necessários.
+- **Sincronização Mecânica:** recebe bônus nos testes de ativação de engenhocas acopladas à armadura igual à quantidade de melhorias presentes nela.
+
+**Ativas**
+- **Ego:** gaste 2 PE para adicionar Inteligência ao resultado de um teste de perícia. Não funciona em ataques.
+- **Fabricação de Engenhocas:** gaste 3 PE e 1 rodada para fabricar uma engenhoca com uma melhoria. Exige pelo menos 12 sucatas em metais e materiais. Escolha:
+  - Torreta: 6 PV, Defesa 5, dano 2d8 e alcance de 9 metros. Age depois do Inventor.
+  - Robô auxiliar: 10 PV, Defesa 12, dano 2d4, alcance de 2 metros e inventário 4. Age antes do Inventor.
+  - Armadilha mecânica: causa 5d4 de dano. Pode ser escondida com Furtividade e desarmada com Crime DT 15.
+- **Reparo de Emergência:** gaste 2 PE e uma ação padrão para restaurar metade dos PV máximos de um equipamento quebrado. Ele volta a funcionar caso alcance os pontos necessários.
+- **Sobrecarga:** gaste 3 PE e uma ação padrão. Durante 2 rodadas, o equipamento recebe +5 de dano e +2 de Defesa. Ao terminar, quebra. Não funciona em equipamentos totalmente sem carga.
+- **Núcleo Reforçado:** gaste 2 PE e uma ação padrão. Uma engenhoca ou robô recebe +10 PV temporários e +2 de Defesa até o fim da cena.
+- **Ativação Instantânea:** gaste 4 PM para ativar um implante corporal como ação livre, ignorando sua ação padrão habitual.
+
+---
+
+## BERSERKER
+
+**Especialista em força bruta, resistência e combate selvagem.**
+
+O Berserker é um guerreiro movido pela fúria e pelos instintos. Sua resistência permite continuar lutando mesmo após sofrer ferimentos graves. Alguns apresentam características monstruosas, herdadas de criaturas, demônios ou mutações.
+
+### Atributos e recursos
+- Dinheiro inicial: 7d6.
+- Atributos: +1 Força, +1 Vigor e -2 Inteligência.
+- Limite de PE e PM por turno: 1 + Força.
+- Proficiências: escudos pesados, armaduras leves e armas corpo a corpo, exceto pesadas e superiores.
+- Treinamentos: escolha Luta ou Pontaria; escolha Fortitude ou Agilidade. Recebe ainda perícias adicionais iguais à Inteligência.
+- PV iniciais: 24 + Vigor.
+- Sanidade inicial: 65.
+- Fúria máxima: 2 + Carisma.
+- PM máximos: 1 + Carisma.
+- Habilidades passivas: 4 espaços.
+- Habilidades ativas: 1 espaço.
+
+### Equipamentos iniciais
+- Escolha entre um montante e um machado de guerra.
+- Escolha entre uma armadura leve e um escudo.
+- Escolha uma característica da lista de deformidades monstruosas.
+- Escolha entre Loucura ou Suicida na lista de características.
+
+### Fúria
+
+O Berserker pode entrar em Fúria como ação livre e encerrá-la no próximo turno, também como ação livre.
+
+Enquanto estiver em Fúria:
+- Recebe metade do dano de ataques físicos não mágicos.
+- Recebe vantagem em testes de Força.
+- Adiciona sua Fúria máxima às rolagens de dano.
+
+A Fúria termina caso, ao final de uma rodada, você não tenha realizado um ataque, não tenha sido alvo de um efeito ou fique sem pontos de Fúria.
+
+### Habilidades
+
+**Passivas**
+- **Defesa sem Armadura:** sem armadura, sua Defesa é 10 + Agilidade + Constituição. Pode utilizar escudos normalmente.
+- **Crítico Brutal:** aumenta em +1 o multiplicador de crítico com armas corpo a corpo e de arremesso.
+- **Destruidor:** com Força 3, pode rolar novamente resultados 1 ou 2 no dano de armas corpo a corpo de duas mãos, uma vez por ataque.
+- **Espírito Inquebrável:** com Alma de Bronze, não fica inconsciente ao chegar a 0 PV enquanto estiver em Fúria. Morre ao atingir PV negativos iguais à metade dos PV máximos.
+- **Esquiva Sobrenatural:** nunca fica surpreendido ou desprevenido.
+- **Alma de Bronze:** ao entrar em Fúria, recebe PV temporários iguais à soma de Força e Vigor.
+- **Sede Sanguinária:** em Fúria, recupera 10 PV e 1 ponto de Fúria ao conseguir um crítico ou reduzir um inimigo a 0 PV.
+
+**Ativas**
+- **Ataque Descuidado:** recebe +1 dado nos testes de ataque, mas os inimigos também recebem +1 dado nos ataques contra você. Dura até o início do próximo turno.
+- **Ódio Selvagem:** gaste 2 PM para receber +2 nos ataques e +2 no dano corpo a corpo. Não pode realizar ações que exijam calma ou concentração.
+- **Golpe Poderoso:** gaste 1 PM ao acertar um ataque corpo a corpo ou de arremesso para adicionar um dado de dano da arma.
+- **Brado Assustador:** com Treinado em Intimidação, utiliza uma ação de movimento para deixar vulneráveis todos os inimigos em alcance curto até o fim da cena. Custo: 1 PM.
+- **Adrenalina:** gaste 2 PM para receber uma ação padrão adicional.
+
+---
+
+## LADINO
+
+**Especialista em furtividade, agilidade e infiltração.**
+
+O Ladino utiliza velocidade, astúcia e precisão para superar obstáculos. É especializado em furtividade, roubos, armadilhas e ataques oportunistas, preferindo evitar confrontos diretos quando pode conseguir vantagem sobre seus inimigos.
+
+### Atributos e recursos
+- Dinheiro inicial: 17d6.
+- Atributos: +2 Agilidade e -2 Vigor.
+- Limite de PE e PM por turno: 1 + Agilidade.
+- Proficiências: armas simples e táticas.
+- Treinamentos: Reflexos e Furtividade, além de 2 perícias adicionais (+ Inteligência).
+- PV iniciais: 12 + Vigor.
+- Sanidade inicial: 90.
+- PM máximos: 4 + Carisma.
+- PE máximos: 6 + Agilidade.
+- Habilidades passivas: 3 espaços.
+- Habilidades ativas: 2 espaços.
+
+### Equipamentos iniciais
+- 2 armas simples.
+- 3 itens gerais de até 30 sucatas cada.
+- 1 talento da lista de talentos.
+- 3 águas potáveis.
+- 3 comidas de até 30 sucatas cada.
+
+### Habilidades
+
+**Passivas**
+- **Ataque Rápido:** recebe +1 dado de dano com armas de disparo ou armas que utilizem Agilidade nos ataques.
+- **Mãos Leves:** enquanto escondido, pode roubar objetos de peso até 1 sem teste de Crime. Objetos mais pesados exigem teste.
+- **Especialista em Armadilhas:** recebe +5 em Investigação para encontrar armadilhas e em resistências contra elas. Desarma mecanismos com uma ação padrão.
+- **Camuflagem Sombria:** recebe +5 em Furtividade em locais escuros ou sombreados.
+- **Mente Criminosa:** soma Inteligência aos testes de Crime e Furtividade. Pré-requisito: Inteligência 1.
+- **Gatuno:** recebe +2 em Atletismo e mantém o deslocamento normal ao escalar. Não fica desprevenido durante a escalada.
+- **Escapista:** recebe +5 em Acrobacia para escapar de agarrões e atravessar espaços apertados ou obstáculos.
+- **Veneno Persistente:** venenos aplicados às armas duram três ataques.
+  
+**Ativas**
+- **Movimento Ágil:** recebe uma ação bônus para correr, esconder-se ou sacar um equipamento sem gastar a ação de movimento.
+- **Mira Precisa:** recebe vantagem no próximo ataque do turno, mas seu deslocamento fica reduzido a zero até o fim dele.
+- **Esquiva Instintiva:** uma vez por dia, tenta evitar completamente um ataque. Caso falhe, recebe metade do dano.
+- **Emboscar:** na primeira rodada de combate, gaste 2 PE para realizar uma ação padrão adicional. Pré-requisito: Agilidade 3.
+- **Contatos no Submundo:** gaste 2 PM e realize Carisma DT 10 ao chegar a uma comunidade equivalente a vila ou maior. Com sucesso, recebe +5 em Investigação para interrogar pessoas e 20% de desconto em itens mundanos, poções e pergaminhos enquanto permanecer nela. Também pode conseguir mercadorias e serviços proibidos, conforme disponibilidade definida pelo mestre.
+- **Roubo de Mana:** ao causar dano com um ataque furtivo, recupera 1 PM temporário e retira 1 ponto de mana da criatura para cada 1d6 de dano causado. Uma vez por cena contra cada criatura. Pré-requisito: Agilidade 3.
+- **Fuga Formidável:** gaste 1 PM e uma ação completa. Até o fim da cena, recebe +3 metros de deslocamento, +5 em Acrobacia e Atletismo e ignora terrenos difíceis. Os benefícios terminam caso realize ações que não estejam relacionadas à fuga. Pode atacar apenas inimigos que impeçam sua fuga ou ajudar aliados que estejam escapando. Pré-requisito: Inteligência 1.
+
+---
+
+## MAGO
+
+**Especialista em conhecimento e manipulação arcana.**
+
+O Mago estuda as forças sobrenaturais e utiliza seu conhecimento para conjurar diferentes tipos de magia. Sua principal vantagem é a versatilidade, podendo adaptar suas conjurações às necessidades do combate e da exploração.
+
+### Atributos e recursos
+- Dinheiro inicial: 9d6.
+- Atributos: +2 Inteligência, -2 Vigor e -1 Força.
+- Limite de PE e PM por turno: 1 + Inteligência.
+- Treinamentos: Misticismo e Vontade, além de 3 perícias adicionais (+ Inteligência).
+- PV iniciais: 8 + Vigor.
+- PM máximos: 6 + Inteligência.
+- PE máximos: 2 + Vigor.
+- Atributo-base de magia: Inteligência.
+- Habilidades passivas: 2 espaços.
+- Habilidades ativas: 1 espaço.
+
+### Equipamentos iniciais
+- 1 grimório.
+- Escolha entre uma varinha, uma orbe ou um cajado.
+- 3 comidas de até 30 sucatas cada.
+- 3 águas potáveis.
+
+### Grimório
+
+O grimório permite registrar e preparar as magias conhecidas pelo Mago.
+
+- Começa conhecendo 5 magias de 1º círculo.
+- Pode aprender todos os tipos de magia, exceto invocações.
+- Consultar o grimório exige uma ação de movimento.
+- Registrar uma nova magia exige um descanso curto ou longo.
+- Pode memorizar metade das magias conhecidas por dia, arredondada para baixo.
+- Após um descanso curto ou longo, pode substituir as magias memorizadas por outras que conheça.
+
+### Terceiro Olho
+
+O Mago recebe três benefícios sobrenaturais:
+- **Visão no Escuro:** enxerga na escuridão em até 18 metros.
+- **Compreensão Maior:** consegue ler qualquer idioma.
+- **Ver Invisibilidade:** enxerga criaturas e objetos invisíveis a até 3 metros, desde que possua linha de visão.
+
+### Habilidades
+
+**Passivas**
+- **Poder Mágico:** recebe +1 PM máximo para cada 2 magias aprendidas permanentemente.
+- **Resistência Arcana:** recebe vantagem em testes de resistência contra magias e resistência 10 contra danos mágicos.
+- **Ressonância Arcana:** quando uma magia é anulada a até 9 metros, recupera 1 PM. Uma vez por rodada.
+
+**Ativas**
+- **Magia Restauradora:** ao conjurar uma magia de cura, pode gastar uma ação de movimento adicional para aumentar a cura em +1 dado.
+- **Reflexão Arcana:** gaste o dobro dos PM utilizados pela magia adversária para tentar refleti-la. Faça um teste de Misticismo contra o teste do oponente. Se vencer, a magia retorna ao conjurador.
+- **Barreira Protetora:** gaste 3 PM como reação para anular o dano de uma magia lançada contra você.
+- **Choque de Magias:** gaste PM iguais ao custo da magia adversária para lançar uma magia de ataque contra ela. Se seu dano for igual ou superior, ambas são anuladas. Se a magia inimiga superar a sua em mais de 10 pontos de dano, sua magia é anulada e você recebe o efeito completo da adversária.
+- **Combinação Elemental:** gaste 2 PM adicionais para combinar duas magias de elementos diferentes conjuradas em sequência.
+- **Esforço Extra:** gaste 4 PE para receber uma ação padrão adicional.
+- **Último Recurso:** quando estiver sem PM, pode sacrificar 3 PV para cada PM necessário à conjuração. Não pode utilizar a habilidade se o pagamento reduzir seus PV a zero ou menos.
+
+---
+
+## AVENTUREIRO
+
+**Especialista em exploração e sobrevivência.**
+
+O Aventureiro é preparado para enfrentar ambientes hostis e condições extremas. Sabe encontrar recursos, preparar abrigos, improvisar ferramentas e manter o grupo vivo em um mundo onde água, alimento e segurança são escassos.
+
+### Atributos e recursos
+- Dinheiro inicial: 11d6.
+- Atributos: +1 Agilidade, +1 Vigor e -1 Carisma.
+- Limite de PE e PM por turno: 1 + Vigor.
+- Proficiências: armas simples e armaduras leves.
+- Treinamentos: Sobrevivência e Atletismo, além de 3 perícias adicionais (+ Inteligência).
+- PV iniciais: 16 + Vigor.
+- Sanidade inicial: 80.
+- PE máximos: 5 + Vigor.
+- PM máximos: 1 + Inteligência.
+- Habilidades passivas: 4 espaços.
+- Habilidades ativas: 2 espaços.
+
+### Equipamentos iniciais
+- 1 mochila pequena.
+- 1 pomada cicatrizante.
+- 1 bandagem.
+- 3 comidas de até 30 sucatas cada.
+- 3 águas potáveis.
+- 1 arma simples.
+- 1 equipamento geral de até 100 sucatas.
+
+### Habilidades
+
+**Passivas**
+- **Resistência Adaptativa:** resistência 5 contra frio e calor ambientais. Reduz pela metade as penalidades causadas por temperaturas extremas.
+- **Especialista em Descanso:** aumenta em +1 o nível de qualidade do descanso preparado para você e seus aliados.
+- **Corpo Econômico:** durante um descanso, consome uma unidade a menos de comida ou água, à escolha.
+- **Estômago de Ferro:** recebe vantagem contra doenças, intoxicações e contaminações alimentares. Pode consumir alimentos estragados sem sofrer seus efeitos comuns, mas continua vulnerável a venenos e toxinas.
+- **Instinto de Exploração:** recebe +5 em Sobrevivência para encontrar água, alimentos, materiais naturais e abrigos. Também identifica rastros recentes.
+- **Mochila Organizada:** aumenta o limite do inventário em 2 + Vigor.
+- **Recuperação Natural:** durante descansos curtos ou longos, recupera +1d6 PV adicional. A recuperação que ultrapassar o máximo de PV torna-se vida temporária até o final do dia.
+- **Caçador Experiente:** após observar uma criatura durante uma rodada, identifica uma fraqueza física ou comportamental. Recebe +2 de dano contra ela.
+- **Combate Improvisado:** utiliza objetos comuns como armas sem penalidades e recebe +10 de dano com armas improvisadas.
+- **Reflexos de Caçador:** recebe +4 em testes de Agilidade contra ataques surpresa, armadilhas e perigos ambientais.
+- **Movimentação de Combate:** terrenos naturais difíceis não reduzem seu deslocamento. Levantar-se após ficar caído não exige ação de movimento.
+- **Sono Leve:** recebe vantagem em Percepção para perceber ameaças durante o descanso. Não pode ser surpreendido enquanto descansa em um abrigo preparado.
+- **Instinto de Preservação:** uma vez por combate, quando um ataque reduziria seus PV a zero ou menos, permanece com 1 PV. Só pode reutilizar após 2 dias.
+
+**Ativas**
+- **Controle de Temperatura:** gaste 3 PE e 5 turnos para aumentar ou diminuir em até 2 níveis a temperatura de um ambiente fechado. O efeito permanece enquanto o ambiente estiver protegido e os materiais continuarem funcionando.
+- **Regulação Térmica:** gaste 2 PE e uma ação padrão para aumentar ou diminuir sua temperatura corporal em um nível, reduzindo os efeitos de temperaturas extremas.
+- **Acampamento Preparado:** gaste 3 PE e uma cena para preparar um local de descanso. O próximo descanso recebe +1 nível de qualidade e os participantes recebem +2 em testes para perceber ameaças.
+- **Purificação de Emergência:** gaste 2 PE e uma cena para purificar até 3 unidades de água contaminada. Não funciona contra contaminações sobrenaturais ou extremamente perigosas.
+- **Racionamento Extremo:** gaste 2 PE e uma ação completa. Durante o próximo descanso, cada unidade de comida ou água pode alimentar ou hidratar uma pessoa adicional. Afeta até 4 pessoas.
+- **Marcha Forçada:** gaste 3 PE como ação livre. Durante 3 rodadas, recebe +3 metros de deslocamento e vantagem em Atletismo. Ao terminar, recebe 1 nível de exaustão.
+- **Golpe Oportunista:** gaste 2 PE como reação quando um inimigo errar um ataque corpo a corpo contra você para realizar imediatamente um ataque corpo a corpo contra ele.
+- **Ataque nas Articulações:** gaste 2 PE e uma ação padrão. Se acertar, causa dano normal e força um teste de resistência. Em caso de falha, escolha:
+  - Braços: -2 nos ataques.
+  - Pernas: deslocamento reduzido pela metade.
+  - Cabeça: -2 em Percepção.
+  
+  Dura até o fim do próximo turno do alvo.
+- **Investida Selvagem:** gaste 2 PE e uma ação completa para avançar até seu deslocamento e atacar. Se acertar, causa +2 dados de dano, mas recebe -2 em Defesa até o início do próximo turno.
+- **Armadilha de Combate:** gaste 2 PE e uma ação completa para preparar uma armadilha em espaço adjacente. A primeira criatura que entrar deve realizar um teste de resistência. Se falhar, sofre 3d6 de dano e fica caída. Pode ser encontrada com Investigação.
+- **Fuga:** gaste 2 PE como reação ao ser atingido. Recua até 3 metros e reduz o dano recebido em 1d10 + Agilidade. Não funciona se estiver agarrado, imobilizado ou encurralado.
+- **Adrenalina de Emergência:** gaste 3 PE como ação livre. Durante 2 rodadas, recebe +4 em ataques, +2 metros de deslocamento e +4 em Atletismo. Ao terminar, perde sua próxima ação de movimento e 1 ponto de sede.
+- **Preparação de Campo:** gaste 3 PE e uma ação completa para preparar uma área de 6 metros. Escolha:
+  - Defensivo: aliados recebem +4 em Defesa.
+  - Ofensivo: aliados recebem +2 no primeiro ataque e +1 dado de acerto.
+  - Camuflagem: aliados recebem +5 em Furtividade.
+  
+  O benefício termina quando o grupo abandona a área ou o combate acaba.
+- **Queimar Reservas:** gaste 5 PE como ação livre. Durante 2 rodadas, recebe +2 em Força, +2 em Vigor e +2 dados com armas corpo a corpo. Ao terminar, perde 1d6 PV, 2 de Fome e 3 de Sede.
+
+---
+
+## BUCANEIRO
+
+**Especialista em navegação, liberdade e combate audacioso.**
+
+Os Bucaneiros são exploradores dos mares e dos céus de um mundo devastado. Podem ser piratas, comerciantes, transportadores ou mercenários. Seu navio representa sua casa, seu sustento e sua maior conquista.
+
+### Atributos e recursos
+- Dinheiro inicial: 20d6.
+- Atributos: +1 Agilidade, +1 Carisma e -2 Inteligência.
+- Limite de PE e PM por turno: 1 + Carisma.
+- Proficiências: armas simples e táticas.
+- Treinamentos: Reflexos e escolha entre Luta ou Pontaria, além de 2 perícias adicionais (+ Inteligência).
+- PV iniciais: 15 + Vigor.
+- Sanidade inicial: 82.
+- PM máximos: 2 + Carisma.
+- PE máximos: 1 + Vigor.
+- Habilidades passivas: 3 espaços.
+- Habilidades ativas: 1 espaço.
+
+### Equipamentos iniciais
+- 1 barco adaptado para viajar pelos céus e mares.
+- 1 arma de fogo, definida com o mestre.
+- 1d4 companheiros de viagem.
+- 9 comidas de até 30 sucatas cada.
+- 9 águas potáveis.
+
+### Habilidades
+
+**Passivas**
+- **Insolência:** soma Carisma à Defesa, limitado pela Agilidade. Não funciona com armadura pesada ou condições que prejudiquem os movimentos.
+- **Evasão:** quando passar em um teste de Reflexos que normalmente reduziria o dano à metade, não recebe dano.
+- **Panache:** recupera 1 PE ao conseguir um crítico ou reduzir um inimigo a 0 PV.
+- **Presença Paralisante:** soma Carisma à Iniciativa. Se agir primeiro no combate, recebe uma ação padrão adicional na primeira rodada. Pré-requisito: Carisma 5.
+- **Folião:** recebe +2 em perícias de Carisma em festas e melhora em uma categoria a atitude das pessoas nesses ambientes. Pré-requisito: Carisma 1.
+- **Entrada Triunfal:** se for o primeiro na Iniciativa, recebe PV temporários iguais a um quarto dos PV máximos até o fim do combate.
+- **Onda de Sangue:** aumenta em um passo o dano de sangramento causado. Efeito cumulativo até 1d12. Pré-requisito: Agilidade 5.
+- **Pistoleiro:** recebe proficiência com armas de fogo e +2 de dano com elas.
+- **Esgrimista:** soma Inteligência ao dano com armas corpo a corpo leves ou ágeis. Pré-requisito: Inteligência 2.
+
+**Ativas**
+- **Audácia:** gaste 3 PM para somar Carisma a um teste de perícia. Não funciona em ataques.
+- **Flagelo dos Mares:** uma vez por dia, pode lançar Amedrontar utilizando Carisma. Exige Treinado em Intimidação.
+- **Poder de Bucaneiro:** escolha uma opção:
+  - Abusar dos Fracos: aumenta em um passo o dano contra criaturas sob efeito de medo. Exige Flagelo dos Mares.
+  - Amigos no Porto: ao chegar a uma comunidade portuária, faça Carisma DT 10. Se passar, encontra um contato que pode oferecer um favor ou atuar como parceiro veterano por um dia. Exige Carisma 3.
+- **Ataque Acrobático:** ao se aproximar de um inimigo com salto ou pirueta, utilizando Atletismo ou Acrobacia DT 16, recebe +2 no ataque e no dano realizado no mesmo turno.
+- **Bravata Audaz:** gaste 1 PM para assumir um desafio específico. Caso o cumpra, seus PM máximos aumentam permanentemente em +1, mediante aprovação do mestre.
+- **Ripostar:** ao evitar um ataque com Aparar, gaste 4 PE para realizar imediatamente um ataque corpo a corpo contra o agressor, caso esteja ao alcance. Pré-requisito: Agilidade 5.
+- **Grudar o Cano:** gastando 1 PE, não sofre a penalidade de -5 ao atacar com arma de fogo um inimigo adjacente e aumenta o dano em um passo. Exige Treinado em Luta e Pistoleiro.
+- **Sortudo pra Caralho:** gaste 5 PE para rolar novamente um teste. Na segunda rolagem, qualquer resultado 11 ou superior é considerado 20 não natural.
+
+---
+
+## INVOCADOR
+
+**Especialista em criaturas sobrenaturais e conjurações.**
+
+O Invocador utiliza rituais, símbolos e energia sobrenatural para trazer criaturas de outros planos ao mundo físico. Seu poder depende principalmente das entidades que consegue materializar e comandar.
+
+### Atributos e recursos
+- Dinheiro inicial: 7d6.
+- Atributos: +2 Carisma, +1 Inteligência, -2 Força e -1 Vigor.
+- Limite de PE e PM por turno: 1 + Carisma.
+- Proficiências: armas simples.
+- Treinamentos: Misticismo e Vontade, além de 2 perícias adicionais (+ Inteligência).
+- PV iniciais: 10 + Vigor.
+- Sanidade inicial: 78.
+- PM máximos: 4 + Carisma.
+- PE máximos: 3 + Inteligência.
+- Atributo-base de magia: Carisma.
+- Habilidades passivas: 3 espaços.
+- Habilidades ativas: 1 espaço.
+
+### Equipamentos iniciais
+- 1 grimório de invocação.
+- 1 arma simples à escolha.
+- 1 símbolo utilizado nas conjurações.
+- Acesso apenas a magias de invocação.
+- 1 comida de até 30 sucatas.
+- 1 água potável.
+- Magia inicial: Conjurar Monstro.
+
+### Habilidades
+
+**Passivas**
+- **Vínculo Espiritual:** enquanto sua invocação estiver a até 9 metros, recebe +2 em testes de resistência contra efeitos sobrenaturais.
+- **Invocação Resistente:** suas criaturas recebem +5 PV máximos.
+- **Familiaridade Arcana:** recebe +5 em Misticismo relacionado a criaturas sobrenaturais, entidades e invocações.
+- **Comandante de Criaturas:** soma Carisma ao dano causado por sua criatura conjurada.
+- **Proteção Compartilhada:** uma vez por rodada, enquanto sua criatura estiver a até 6 metros, pode transferir para ela metade do dano de um ataque recebido.
+- **Invocação Persistente:** quando sua criatura seria reduzida a 0 PV, gaste 2 PM para mantê-la com 1 PV. Uma vez por cena.
+- **Especialização em Invocações:** escolha bestas, espíritos ou monstros. Suas criaturas desse tipo recebem +2 no dano.
+
+**Ativas**
+- **Ataque Coordenado:** gaste 2 PM para ordenar que sua invocação ataque o mesmo alvo que você, sem gastar uma ação adicional.
+- **Sacrifício da Invocação:** gaste 2 PM como reação para fazer sua criatura receber integralmente um ataque que seria direcionado a você.
+- **Sobrecarga de Energia:** gaste 3 PM como ação livre. Durante 2 rodadas, sua criatura recebe +2 em Defesa, +1 dado de dano e +3 metros de deslocamento.
+- **Invocação Explosiva:** gaste 3 PM e uma ação padrão para desfazer sua criatura, causando 3d6 de dano de energia a todas as criaturas em alcance curto dela. A invocação desaparece.
+- **Chamado Emergencial:** gaste 2 PM e uma ação de movimento para teleportar sua criatura a um espaço desocupado a até 9 metros de você.
+- **Recuperação de Vínculo:** gaste 5 PM e uma ação padrão para recuperar 2d8 + Carisma PV da criatura. Uma vez por cena.
+
+---
+
+## PALADINO
+
+**Especialista em proteção, combate sagrado e poderes divinos.**
+
+O Paladino é um guerreiro guiado por sua fé, seus juramentos e sua devoção. Utiliza energia divina para fortalecer seus ataques, proteger aliados e combater ameaças sobrenaturais.
+
+### Atributos e recursos
+- Dinheiro inicial: 8d6.
+- Atributos: +1 Força, +1 Vigor e -2 Agilidade.
+- Limite de PE e PM por turno: 1 + Carisma.
+- Proficiências: armas corpo a corpo pesadas, armaduras pesadas e escudos.
+- Treinamentos: Luta e Vontade, além de 2 perícias adicionais (+ Inteligência).
+- PV iniciais: 20 + Vigor.
+- Sanidade inicial: 85.
+- PM máximos: 2 + Carisma.
+- PE máximos: 1 + Vigor.
+- Atributo-base das habilidades divinas: Carisma.
+- Habilidades passivas: 4 espaços.
+- Habilidades ativas: 2 espaços.
+
+### Equipamentos iniciais
+- 1 água potável.
+- 1 comida de até 30 sucatas.
+- 1 arma corpo a corpo pesada.
+- 1 armadura pesada.
+- 1 escudo.
+- 1 símbolo sagrado da divindade, marcado em alguma parte do corpo.
+
+### Habilidades
+
+**Passivas**
+- **Abençoado:** recebe a bênção de uma divindade escolhida pelo personagem.
+- **Código do Herói:** deve manter sua palavra, ajudar inocentes e não mentir, trapacear ou roubar. Ao violar o código, perde todos os PM e não pode recuperá-los até o próximo dia. Também fica impossibilitado de utilizar Julgamento Divino até realizar um novo descanso longo.
+- **Julgamento Divino: Caridade:** reduz em 1 PM o custo das habilidades de Paladino que tenham aliados como alvo, até o mínimo de 1 PM.
+- **Julgamento Divino: Castidade:** recebe imunidade a encantamentos e +5 em Intuição para identificar mentiras e blefes.
+- **Virtude Paladinesca: Compaixão:** Cura pelas Mãos passa a funcionar em alcance curto. Pode gastar PM adicionais para aumentar a cura em +1d2 por PM.
+- **Arma Sagrada:** ao utilizar Golpe Divino com a arma preferida de sua divindade, o dano adicional de luz aumenta de 1d8 para 1d12.
+
+**Ativas**
+- **Golpe Divino:** gaste 2 PM ao realizar um ataque corpo a corpo para somar Carisma ao ataque e causar +1d8 de dano de luz.
+- **Cura pelas Mãos:** gaste 2 PM e uma ação de movimento para restaurar 1d4 + 1 PV de uma criatura adjacente, incluindo você. Contra mortos-vivos, causa dano de luz em vez de curar.
+- **Julgamento Divino: Zelo:** gaste 2 PE como ação livre para marcar um inimigo em alcance longo. Enquanto se mover em direção a ele, seu deslocamento é dobrado. Dura até o fim da cena ou até o alvo ser derrotado.
+- **Julgamento Divino: Humildade:** na primeira rodada do combate, utilize uma ação completa para rezar e receber PM temporários iguais ao Carisma. Duram até o fim da cena.
+- **Julgamento Divino: Ofuscamento:** ao utilizar Golpe Divino, gaste 2 PM adicionais para ofuscar inimigos em alcance curto até o início do seu próximo turno.
+- **Julgamento Divino: Arrependimento:** gaste 2 PM como ação livre para marcar um inimigo em alcance curto. Se ele acertar um ataque contra você ou um aliado, deverá passar em Vontade (CD Carisma) ou ficará atordoado durante seu próximo turno. Uma vez por cena por alvo.
+- **Julgamento Divino: Autoridade:** gaste 3 PM e uma ação padrão para ordenar um comando simples a uma criatura em alcance curto. Faça Diplomacia contra Vontade do alvo. Se vencer, ele obedece. Não funciona contra criaturas incapazes de compreender ou sofrer influência mental. Uma vez por cena.
+- **Julgamento Divino: Coragem:** gaste 2 PM e uma ação padrão para conceder imunidade ao medo e +2 em ataques contra o inimigo com maior Defesa Física da cena. Dura até o fim da cena.
+- **Julgamento Divino: Iluminação:** como ação livre, marque um inimigo em alcance curto. Sempre que acertá-lo com um ataque corpo a corpo, recupera 2 PE temporários. Uma vez por cena.
+- **Julgamento Divino: Justiça:** gaste 2 PM como ação livre para marcar um inimigo. Na próxima vez que ele causar dano a você ou a um aliado, deverá passar em Vontade (CD Carisma) ou receberá dano de luz igual à metade do dano causado.
+- **Julgamento Divino: Libertação:** gaste 3 PM e uma ação padrão para remover uma condição negativa de uma criatura em alcance curto. Pode remover condições como abalado, apavorado, paralisado e envenenado. Não remove doenças, maldições permanentes ou efeitos que exijam magia específica.
+- **Aura Antimagia:** gaste 4 PM e uma ação padrão para criar uma aura de 6 metros durante 3 rodadas. Você e seus aliados podem rolar novamente um teste de resistência contra uma magia recém-lançada, utilizando obrigatoriamente o segundo resultado. Pré-requisito: Carisma 6.
+- **Julgamento Divino: Salvação:** gaste 2 PM como ação livre para marcar um inimigo em alcance curto. Até o fim da cena, sempre que acertá-lo com um ataque corpo a corpo, recupera 5 PV.
+
+---
+
+## DUELISTA
+
+**Especialista em armas de fogo, precisão e confrontos individuais.**
+
+O Duelista é um combatente de reflexos rápidos e pontaria precisa. Sua especialidade está em sacar antes dos adversários, encontrar aberturas e eliminar ameaças com disparos certeiros.
+
+### Atributos e recursos
+- Dinheiro inicial: 12d6.
+- Atributos: +2 Agilidade, -1 Vigor e -1 Inteligência.
+- Limite de PE e PM por turno: 1 + Agilidade.
+- Proficiências: armas simples e armas de fogo.
+- Treinamentos: Pontaria e Reflexos, além de 2 perícias à escolha (+ Inteligência).
+- PV iniciais: 11 + Vigor.
+- Sanidade inicial: 81.
+- PM máximos: 1 + Carisma.
+- PE máximos: 3 + Agilidade.
+- Habilidades passivas: 3 espaços.
+- Habilidades ativas: 2 espaços.
+
+### Equipamentos iniciais
+- Escolha duas armas: dois revólveres, duas pistolas ou outra combinação permitida pelo mestre.
+- 12 balas curtas.
+- 1 arma corpo a corpo simples.
+- 3 itens gerais de até 30 sucatas cada.
+- 1 talento da lista de talentos.
+- 3 águas potáveis.
+- 3 comidas de até 30 sucatas cada.
+- 1d3 robôs de fazenda.
+- 1 celeiro pequeno na superfície.
+
+### Habilidades
+
+**Passivas**
+- **Mão Coçando:** uma vez por rodada, pode sacar ou guardar uma arma de fogo como ação livre.
+- **Oia que eu te Pego:** recebe +2 em ataques com armas de fogo contra alvos em alcance curto ou médio, desde que não esteja desprevenido ou com a visão prejudicada.
+- **Meu Xodó:** recebe +1 dado de dano com revólveres contra alvos em alcance curto. Não funciona com espingardas, rifles ou outras armas de fogo.
+- **Calma, Se Tá Brabo?:** recebe +5 em resistências contra intimidação e medo. Não sofre penalidades por estar diante de um inimigo que tente intimidá-lo.
+- **Vista de Gambá:** recebe +5 em Percepção para encontrar criaturas escondidas e observar movimentos. Ignora uma penalidade de distância em ataques com armas de fogo.
+- **Só Nós Dois, Bonitão:** quando enfrenta apenas um inimigo em combate direto, recebe +2 em Reflexos e Pontaria contra ele.
+- **Guarda Aberta, Meu Chapa:** ao acertar um inimigo com arma de fogo, identifica uma abertura. Seu próximo ataque contra ele recebe +2 de dano. Só pode marcar uma criatura por vez.
+
+**Ativas**
+- **Chuva de Chumbo:** gaste 4 PE e uma ação padrão para realizar dois disparos contra um ou dois alvos dentro do alcance. Cada disparo exige um teste de Pontaria e consome munição. Ambos recebem -2 no teste de ataque.
+- **OIA A CABEÇA:** gaste 2 PE e uma ação padrão para disparar próximo de um inimigo. Ele deve passar em Reflexos DT 15 ou ficará desprevenido até o início do próximo turno dele.
+- **Pé-Leve:** gaste 2 PE e uma ação de movimento. Até o fim do turno, recebe +3 em acerto, +5 em Reflexos contra ataques de oportunidade e ignora penalidades de ataques contra inimigos corpo a corpo adjacentes a você ou seus aliados.
+- **No Capricho:** gaste 3 PE e uma ação padrão para realizar um disparo concentrado. Se acertar, causa +2 dados de dano. Se errar, perde a oportunidade de realizar outro ataque até o início do próximo turno. Pré-requisito: Agilidade 3.
+- **Vamo Conhecer o Diabo AGORA:** quando estiver com 25% ou menos dos PV, gaste 1 PE como ação livre para realizar um disparo com +5 em Pontaria e +1 dado de dano. Uma vez por dia. Pré-requisito: Vigor 2.
+- **Mãos do Diabo:** gaste 2 PE e uma ação padrão para sacar e disparar rapidamente, recebendo +5 em Pontaria.
+- **Pera que eu Tô Mirando, DISGRAMA:** gaste 2 PE e uma ação completa para concentrar a mira. Recebe vantagem no próximo ataque com arma de fogo durante o turno e, se acertar, causa +2 dados de dano. Seu deslocamento fica reduzido a zero até realizar o disparo.
+
+---
+# Sistema de Magias
+
+Atualmente, existem cinco graus de magia conhecidos no mundo. Embora pareça algo extraordinário, não se anime tanto! São pouquíssimas as pessoas que realmente sabem conjurá-las, e menos ainda aquelas que conhecem sua verdadeira origem.
+
+De onde vieram? Como surgiram? Por que algumas pessoas conseguem utilizá-las enquanto outras não? São perguntas interessantes, mas, infelizmente, ninguém parece ter respostas muito boas. E, sinceramente, quem tem tempo para investigar esses mistérios quando existem problemas muito maiores esperando lá fora?
+
+## Graus de magia
+
+As magias são divididas em cinco graus. Quanto maior o grau, maior é o custo de energia necessário para conjurá-las.
+
+| Grau | Custo em PM |
+|:---:|:---:|
+| Grau 1 | 1 PM |
+| Grau 2 | 3 PM |
+| Grau 3 | 6 PM |
+| Grau 4 | 10 PM |
+| Grau 5 | 15 PM |
+
+## Dificuldade de conjuração
+
+Toda magia possui uma dificuldade de conjuração, que varia de acordo com seu grau. Para realizar o teste, considere a dificuldade correspondente ao grau da magia e acrescente a quantidade de PM gasta em sua conjuração.
+
+| Grau | Dificuldade |
+|:---:|:---:|
+| Grau 1 | 14 + PM gastos |
+| Grau 2 | 15 + PM gastos |
+| Grau 3 | 16 + PM gastos |
+| Grau 4 | 17 + PM gastos |
+| Grau 5 | 18 + PM gastos |
+
+## Regras de conjuração
+
+Antes de utilizar uma magia, é importante conhecer algumas regras básicas:
+
+- **Tempo de conjuração:** lançar uma magia exige uma ação padrão.
+- **Gestos e palavras:** para conjurar uma magia, é necessário realizar os gestos e pronunciar as palavras necessárias.
+- **Impossibilidade de conjuração:** se você estiver em uma condição que impeça o uso das mãos ou a capacidade de falar, não poderá conjurar magias.
+
+## Tipos de magia
+
+As magias são classificadas de acordo com seus efeitos e a maneira como manipulam as forças sobrenaturais do mundo.
+
+### 1. Magias de proteção
+
+São utilizadas para criar defesas, anular outras magias ou expulsar criaturas invocadas, enviando-as de volta aos seus planos de origem.
+
+Em outras palavras: se alguma coisa estiver tentando acabar com você, talvez uma dessas magias seja uma boa ideia para evitar que você morra.
+
+### 2. Magias de detecção e conhecimento
+
+Permitem descobrir informações ocultas, investigar acontecimentos do passado ou até mesmo vislumbrar possibilidades do futuro.
+
+São especialmente úteis para encontrar pistas, revelar segredos e descobrir coisas que deveriam permanecer escondidas.
+
+### 3. Magias de convocação e transporte
+
+Permitem transportar matéria de um lugar para outro, trazendo objetos ou criaturas por meio do Éter Entre Mundos.
+
+Esse deslocamento acontece através do próprio Éter. Portanto, qualquer efeito que bloqueie viagens etéreas também impede convocações.
+
+Criaturas convocadas aparecem em uma superfície desocupada. Quando são destruídas, desaparecem e retornam aos seus mundos de origem.
+
+### 4. Magias de encantamento
+
+Afetam diretamente a mente de outras criaturas, podendo alterar pensamentos, emoções, percepções e comportamentos.
+
+Todos os encantamentos são considerados efeitos mentais.
+
+Então, cuidado com aquilo que você coloca dentro da cabeça dos outros... ou com o que deixam colocar dentro da sua.
+
+### 5. Magias de energia
+
+Manipulam ou produzem energia pura, permitindo criar manifestações como ácido, eletricidade, fogo e frio.
+
+Essas manifestações estão associadas aos quatro elementos:
+
+- **Terra:** associada ao ácido.
+- **Ar:** associado à eletricidade.
+- **Fogo:** associado às chamas.
+- **Água:** associada ao frio.
+
+Magias de fogo também funcionam debaixo d'água, mas produzem vapor quente em vez de chamas abertas.
+
+Além dessas manifestações, existem outras formas de energia:
+
+- **Luz:** energia positiva, capaz de iluminar, curar ou causar dano.
+- **Essência:** energia mágica pura.
+
+### 6. Magias de ilusão
+
+Enganam os sentidos e a percepção, podendo fazer alguém enxergar algo que não existe ou ignorar alguma coisa que está bem diante de seus olhos.
+
+Todas as ilusões são consideradas efeitos mentais.
+
+### 7. Magias de necromancia e trevas
+
+Canalizam energia negativa e são capazes de criar escuridão, drenar a força vital de criaturas vivas e até mesmo criar mortos-vivos.
+
+Todas as magias de necromancia são consideradas efeitos de trevas.
+
+### 8. Magias de transformação
+
+Alteram as propriedades físicas de criaturas ou objetos. Podem modificar características, transformar materiais e alterar a própria estrutura das coisas.
+
+Uma pedra pode deixar de ser apenas uma pedra... e você pode deixar de ser exatamente aquilo que era antes.
+
+# EQUIPAMENTOS E SUPRIMENTOS
+
+Neste capítulo estão reunidos os equipamentos disponíveis para os personagens: munições, baterias, armaduras, escudos, alimentos e bebidas. Cada item possui um preço em Sucatas (S), peso e efeitos específicos.
+
+Antes de comprar ou utilizar um equipamento, confira se sua classe possui a especialização necessária.
+
+## 1. Regras gerais de equipamentos
+
+**Especialização da classe**
+
+Sua classe determina quais armas, proteções e equipamentos você pode utilizar.
+
+- Você só pode comprar equipamentos para os quais sua classe possui especialização.
+- Caso consiga um equipamento durante o RPG sem possuir a especialização necessária, poderá tentar utilizá-lo, mas receberá **desvantagem e -5 nos testes realizados com ele**.
+- Ter Sucatas suficientes não permite ignorar as restrições da classe.
+
+**Armas superiores**
+
+Armas superiores possuem maior capacidade de causar dano. Elas aumentam o dano da arma em **+1 dado do mesmo tipo**.
+
+Exemplo: uma arma que causa 2d6 de dano passa a causar 3d6.
+
+**Equipamentos que não podem receber melhorias**
+
+Alguns itens não aceitam melhorias ou modificações. Isso inclui munições, cartuchos, combustíveis e baterias, salvo quando uma habilidade ou regra específica da classe permitir.
+
+Não é possível aplicar melhorias nesses itens por meios convencionais.
+
+**Tipos de dano**
+
+- **C — Cortante:** danos causados por lâminas, cortes e objetos afiados.
+- **P — Perfurante:** danos causados por projéteis, pontas e objetos que perfuram.
+- **I — Impacto:** danos causados por golpes, esmagamentos e colisões.
+- **E — Energia:** danos causados por fontes de energia e efeitos energéticos.
+
+---
+
+# 2. Munições e baterias
+
+Munições são consumidas durante o uso de determinadas armas. Confira o tipo de munição exigido pelo equipamento antes de comprá-la.
+
+| Item | Quantidade | Preço | Peso |
+|---|---:|---:|---:|
+| Munição curta | 10 balas | 4 S | 1 kg |
+| Munição longa | 10 balas | 6 S | 2 kg |
+| Cartuchos | 5 cartuchos | 5 S | 1 kg |
+| Flechas comuns | 5 flechas | 2 S | 0,5 kg |
+| Virotes comuns | 5 virotes | 3 S | 0,5 kg |
+| Virotes reforçados | 5 virotes | 6 S | 0,5 kg |
+| Foguete | 1 unidade | 20 S | 5 kg |
+| Míssil | 1 unidade | 35 S | 10 kg |
+| Munição de canhão | 3 unidades | 110 S | 9 kg |
+| Bateria simples | 1 unidade | 15 S | 1 kg |
+| Bateria de alto volts | 1 unidade | 15 S | Não informado |
+
+### Regras especiais de flechas
+
+Sempre que uma flecha for disparada, role 1d6:
+
+- **Resultado de 1 a 3:** a flecha quebra.
+- **Resultado de 4 a 6:** a flecha permanece utilizável e pode ser recuperada.
+
+Uma flecha que esteja presa no corpo de alguém provoca sangramento caso seja retirada.
+
+### Baterias
+
+Baterias são utilizadas para alimentar implantes e equipamentos que dependem de energia. Confira as exigências de cada equipamento para saber qual tipo de bateria é necessário.
+
+---
+
+# 3. Armaduras e proteções
+
+Armaduras reduzem os danos recebidos e aumentam a Defesa (DF) do personagem. Entretanto, quanto mais pesada for a proteção, maior poderá ser a penalidade sobre sua mobilidade.
+
+## Regras das armaduras
+
+| Categoria | Bônus de DF | Penalidades |
+|---|---:|---|
+| Leve | +1 | Sem penalidade geral informada |
+| Média | +2 | Armaduras com 7 kg ou mais causam -3 em testes de Agilidade |
+| Pesada | +3 | -6 em testes de Agilidade e -4 em testes de Furtividade |
+
+**Resistência da armadura:** quando uma armadura bloqueia dano, metade do dano bloqueado também é aplicada à resistência da própria armadura.
+
+A resistência representa a durabilidade da proteção. Quando ela é comprometida, a armadura pode precisar de reparos ou substituição.
+
+## 3.1 Armaduras leves
+
+Proteções leves oferecem defesa básica sem comprometer significativamente a movimentação.
+
+| Equipamento | DF | Resistência | Preço | Redução de dano | Peso | Temperatura |
+|---|---:|---:|---:|---|---:|---:|
+| Jaqueta reforçada | +1 | 10 | 5 S | 1 | 2 kg | 0 |
+| Roupa antitrauma | +1 | 14 | 9 S | 2 contra impacto; 1 contra outros danos | 2 kg | 0 |
+| Colete à prova de facadas | +1 | 14 | 8 S | 3 contra perfurantes e cortantes; 0 contra balísticos | 3 kg | 1 |
+| Colete balístico discreto | +1 | 18 | 17 S | 4 contra balísticos; 1 contra outros danos | 4 kg | 1 |
+| Colete tático leve | +1 | 16 | 12 S | 2 contra danos físicos | 3 kg | 1 |
+
+### Proteções para partes do corpo
+
+| Equipamento | Proteção | Resistência | Preço | Redução de dano | Peso | Temperatura |
+|---|---|---:|---:|---|---:|---:|
+| Proteção de antebraço | +1 DF contra ataques aos antebraços | 8 | 3 S | 1 contra cortantes | 0,5 kg | 0 |
+| Joelheiras táticas | +1 DF contra ataques aos joelhos | 8 | 3 S | 1 contra impacto | 0,5 kg | 0 |
+| Cotoveleiras táticas | +1 DF contra ataques aos cotovelos | 8 | 3 S | 1 contra impacto | 0,5 kg | 0 |
+
+**Proteções especiais:**
+- Proteção de antebraço: +10% de resistência contra tentativas de arrancar ou mutilar os braços.
+- Joelheiras táticas: +10% de resistência contra tentativas de arrancar ou mutilar as pernas.
+- Cotoveleiras táticas: +10% de resistência contra tentativas de arrancar ou mutilar os braços.
+
+## 3.2 Armaduras médias
+
+Armaduras médias oferecem proteção superior, mas podem limitar a agilidade do personagem. Algumas peças também protegem regiões específicas do corpo.
+
+| Equipamento | DF | Resistência | Preço | Redução de dano | Peso | Temperatura |
+|---|---:|---:|---:|---|---:|---:|
+| Colete balístico padrão | +2 | 24 | 28 S | 7 contra balísticos; 1 contra outros danos | 6 kg | 2 |
+| Colete modular | +2 | 26 | 32 S | 5 contra danos físicos | 7 kg | 2 |
+| Colete com placas balísticas | +2 | 30 | 45 S | 9 contra balísticos; 2 contra outros danos | 9 kg | 2 |
+| Colete antibalístico policial | +2 | 27 | 38 S | 8 contra balísticos; 1 contra outros danos | 8 kg | 2 |
+| Colete militar | +2 | 30 | 48 S | 6 contra todos os danos físicos | 8 kg | 2 |
+| Armadura antidistúrbios | +2 | 26 | 30 S | 4 contra danos físicos | 7 kg | 2 |
+
+### Proteções para partes do corpo
+
+| Equipamento | DF | Resistência | Preço | Redução de dano | Peso | Temperatura |
+|---|---:|---:|---:|---|---:|---:|
+| Capacete balístico | +1 contra ataques à cabeça | 20 | 18 S | 5 contra balísticos; 2 contra outros danos | 2 kg | 1 |
+| Capacete tático | +1 contra ataques à cabeça | 14 | 9 S | 2 contra danos físicos | 1,5 kg | 1 |
+| Proteção de ombros | +1 contra ataques aos ombros | 14 | 6 S | 2 contra cortantes e impacto | 1,5 kg | 1 |
+| Proteção de coxas | +1 contra ataques às coxas | 14 | 7 S | 2 contra cortantes e impacto | 1,5 kg | 1 |
+| Proteção de braços | +1 contra ataques aos braços | 16 | 7 S | 2 contra cortantes e impacto | 1,5 kg | 1 |
+| Proteção de pernas | +1 contra ataques às pernas | 16 | 8 S | 2 contra cortantes e impacto | 2 kg | 1 |
+
+**Proteções especiais:**
+- Capacete balístico: reduz em 10% a chance de sofrer ferimentos graves na cabeça.
+- Proteção de ombros: +15% de resistência contra tentativas de arrancar ou mutilar os braços.
+- Proteção de coxas: +15% de resistência contra tentativas de arrancar ou mutilar as pernas.
+- Proteção de braços: +15% de resistência contra tentativas de arrancar ou mutilar os braços.
+- Proteção de pernas: +15% de resistência contra tentativas de arrancar ou mutilar as pernas.
+
+## 3.3 Armaduras pesadas
+
+Armaduras pesadas são projetadas para suportar grandes quantidades de dano. Em contrapartida, dificultam bastante a movimentação e exigem preparo para serem utilizadas.
+
+| Equipamento | DF | Resistência | Preço | Redução de dano | Peso | Temperatura |
+|---|---:|---:|---:|---|---:|---:|
+| Traje antibombas | +3 | 55 | 180 S | 12 contra explosões e impactos; 5 contra outros danos | 30 kg | 3 |
+| Armadura antimotim completa | +3 | 42 | 65 S | 7 contra impacto; 4 contra outros danos | 15 kg | 3 |
+| Traje balístico pesado | +3 | 48 | 100 S | 10 contra balísticos; 4 contra outros danos | 18 kg | 3 |
+| Armadura militar reforçada | +3 | 50 | 130 S | 9 contra todos os danos físicos | 20 kg | 3 |
+| Traje de proteção contra explosões | +3 | 52 | 155 S | 12 contra explosões e impactos; 4 contra outros danos | 25 kg | 3 |
+| Armadura de assalto | +3 | 45 | 110 S | 7 contra todos os danos físicos | 17 kg | 3 |
+| Traje de proteção química | +1 | 18 | 50 S | 1 contra danos físicos | 5 kg | 2 |
+| Traje de proteção biológica | +1 | 20 | 65 S | 1 contra danos físicos | 6 kg | 3 |
+| Exoesqueleto militar | +3 | 55 | 350 S | 11 contra todos os danos físicos | 35 kg | 2 |
+| Armadura experimental motorizada | +4 | 65 | 500 S | 20 contra todos os danos físicos | 40 kg | 2 |
+
+### Proteções especiais
+
+**Traje antibombas**
+- Reduz em 50% os efeitos de empurrões e arremessos provocados por explosões.
+
+**Traje de proteção química**
+- Impede o contato direto com agentes químicos enquanto estiver intacto.
+- Não protege contra impactos, perfurações ou danos causados pelo rompimento do traje.
+
+**Traje de proteção biológica**
+- Impede o contato direto com agentes biológicos enquanto estiver intacto.
+- Não protege contra impactos, perfurações ou danos causados pelo rompimento do traje.
+
+**Exoesqueleto militar**
+- Permite carregar até 15 kg adicionais sem penalidades de carga.
+- Não elimina as penalidades de mobilidade da armadura.
+
+**Armadura experimental motorizada**
+- Permite carregar até 25 kg adicionais sem penalidades de carga.
+- Necessita de energia para manter os sistemas motorizados funcionando.
+- Sem energia, perde o bônus adicional de DF e a assistência de carga.
+
+---
+
+# 4. Escudos
+
+Escudos são equipamentos defensivos utilizados para aumentar a DF e reduzir o dano recebido. Diferentemente das armaduras, alguns modelos oferecem proteção frontal ou permitem bloquear ataques específicos.
+
+| Equipamento | DF | Resistência | Preço | Redução de dano | Peso | Temperatura |
+|---|---:|---:|---:|---|---:|---:|
+| Escudo de antebraço | +1 | 10 | 3 S | 1 | 1 kg | 0 |
+| Escudo compacto | +1 | 12 | 5 S | 2 | 1,5 kg | 0 |
+| Escudo retrátil | +1 | 12 | 7 S | 2 | 1,5 kg | 0 |
+| Escudo pequeno de policarbonato | +1 | 14 | 6 S | 2 | 1,5 kg | 0 |
+| Escudo balístico portátil pequeno | +2 | 26 | 25 S | 6 contra balísticos; 2 contra outros danos | 5 kg | 1 |
+| Escudo improvisado reforçado | +1 | 8 | 2 S | 1 | 3 kg | 0 |
+| Escudo antimotim | +2 | 24 | 15 S | 4 | 4 kg | 1 |
+| Escudo policial transparente | +2 | 22 | 13 S | 3 | 3,5 kg | 0 |
+| Escudo balístico médio | +2 | 35 | 40 S | 8 contra balísticos; 3 contra outros danos | 8 kg | 1 |
+| Escudo tático | +2 | 27 | 22 S | 5 | 5 kg | 1 |
+| Escudo de proteção frontal | +2 | 32 | 28 S | 6 | 7 kg | 1 |
+| Escudo de policarbonato reforçado | +2 | 28 | 20 S | 4 | 5 kg | 0 |
+| Escudo balístico pesado | +3 | 45 | 70 S | 9 contra balísticos; 4 contra outros danos | 12 kg | 2 |
+| Escudo antimotim reforçado | +2 | 36 | 30 S | 6 | 8 kg | 1 |
+| Escudo militar de assalto | +3 | 50 | 85 S | 8 | 14 kg | 2 |
+| Escudo balístico com visor | +3 | 45 | 75 S | 9 contra balísticos; 4 contra outros danos | 11 kg | 2 |
+| Escudo de cobertura | +3 | 55 | 100 S | 9 | 20 kg | 2 |
+| Escudo antibombas | +3 | 60 | 135 S | 10 contra explosões; 5 contra outros danos | 25 kg | 3 |
+| Escudo experimental reforçado | +3 | 65 | 170 S | 11 | 15 kg | 2 |
+
+### Proteções especiais dos escudos
+
+- **Escudo retrátil:** pode ser recolhido rapidamente, facilitando o uso das mãos.
+- **Escudo improvisado reforçado:** pode ser construído com madeira, metal ou sucata reforçada.
+- **Escudo policial transparente:** permite enxergar através do escudo.
+- **Escudo de policarbonato reforçado:** permite enxergar através do escudo.
+- **Escudo balístico com visor:** permite enxergar através do visor balístico.
+- **Escudo de cobertura:** oferece ampla cobertura frontal. Enquanto estiver sendo utilizado, o personagem não pode correr e sofre -2 em testes de Agilidade.
+- **Escudo antibombas:** reduz em 25% os efeitos de empurrões e arremessos provocados por explosões quando o personagem está protegido atrás dele.
+- **Escudo experimental reforçado:** possui estrutura de materiais experimentais, oferecendo elevada resistência a impactos e perfurações.
+
+---
+
+# 5. Comidas
+
+A alimentação é importante para a sobrevivência. Os alimentos abaixo reduzem a Fome em determinada quantidade de estágios. Alguns precisam ser preparados antes do consumo.
+
+| Alimento | Quantidade | Preço | Fome reduzida | Preparo |
+|---|---:|---:|---:|---|
+| Mingau de fungos | 1 porção | 18 S | 1 estágio | Pronto |
+| Sopa de raízes | 1 tigela | 22 S | 1 estágio | Pronta |
+| Pão de algas | 1 unidade | 25 S | 1 estágio | Pronto |
+| Raízes cozidas | 1 porção | 20 S | 1 estágio | Prontas |
+| Insetos assados | 1 porção | 28 S | 1 estágio | Prontos |
+| Carne de rato mutante | 1 porção | 35 S | 1 estágio | Cozinhar bem |
+| Carne de animal selvagem | 1 porção | 45 S | 1 estágio | Cozinhar |
+| Ovos de criação | 2 unidades | 32 S | 1 estágio | Cozinhar |
+| Peixe seco | 1 porção | 38 S | 1 estágio | Pronto |
+| Frutas cultivadas | 1 porção | 40 S | 1 estágio | Prontas |
+| Barra nutricional | 1 unidade | 45 S | 1 estágio | Pronta |
+| Ração militar | 3 refeições | 145 S | 3 estágios | Pronta |
+| Carne desidratada | 1 pacote | 55 S | 1 estágio | Pronta |
+| Sopa instantânea | 1 pacote preparado | 35 S | 1 estágio | Necessita de água quente |
+| Conserva de carne | 1 lata | 95 S | 2 estágios | Pronta |
+| Conserva de vegetais | 1 lata | 65 S | 1 estágio | Pronta |
+| Refeição sintética | 1 embalagem | 40 S | 1 estágio | Pronta |
+| Proteína concentrada | 1 embalagem | 85 S | 2 estágios | Pronta ou misturada em alimentos |
+| Biscoito de emergência | 1 pacote | 50 S | 1 estágio | Pronto |
+| Alimento de laboratório | 1 cápsula | 70 S | 1 estágio | Pronto |
+| Carne de caça demoníaca tratada | 1 porção | 120 S | 2 estágios | Tratamento e cozimento |
+| Frutas silvestres | 1 porção | 65 S | 1 estágio | Identificar se são próprias para consumo |
+| Cogumelo medicinal | 1 porção | 90 S | 1 estágio | Preparar antes de consumir |
+| Carne cultivada artificialmente | 1 porção | 110 S | 1 estágio | Cozinhar |
+| Refeição de luxo | 1 prato | 180 S | 2 estágios | Pronta |
+| Fruta pré-apocalíptica preservada | 1 unidade | 250 S | 1 estágio | Pronta |
+| Alimento de estase | 1 embalagem | 300 S | 3 estágios | Pronto |
+
+**Efeito especial:**
+- **Cogumelo medicinal:** além de reduzir a Fome em 1 estágio, recupera 1 HP após o preparo.
+
+## Carnes humanas
+
+Em determinadas regiões, a escassez de alimentos pode levar à comercialização de carne humana. Esses itens fazem parte do cenário de sobrevivência e podem estar sujeitos às regras e consequências narrativas do local.
+
+| Alimento | Quantidade | Preço | Fome reduzida | Efeito adicional |
+|---|---:|---:|---:|---|
+| Carne humana fresca | 1 kg | 12 S | 2 estágios | Precisa ser cozida |
+| Carne humana defumada | 1 kg | 20 S | 2 estágios | Pronta para consumo |
+| Carne humana salgada | 1 kg | 18 S | 2 estágios | Aumenta a Sede em 1 estágio |
+| Carne humana enlatada | 500 g | 30 S | 1 estágio | Pronta para consumo |
+| Carne humana desidratada | 300 g | 25 S | 1 estágio | Pronta para consumo |
+
+---
+
+# 6. Bebidas
+
+A hidratação é essencial para a sobrevivência. Nem toda fonte de água é segura: algumas podem provocar doenças, intoxicações ou outros efeitos negativos.
+
+| Bebida | Quantidade | Preço | Sede reduzida | Condição de consumo |
+|---|---:|---:|---:|---|
+| Água de rio | 1 litro | 2 S | Não informada | Não potável; filtrar e tratar |
+| Água de chuva coletada | 1 litro | 5 S | Não informada | Não potável; filtrar e tratar |
+| Água de esgoto | 1 litro | 1 S | Não informada | Imprópria; risco elevado de intoxicação |
+| Água de região demoníaca | 1 litro | 1 S | Não informada | Exige tratamento especial |
+| Água de reservatório antigo | 1 litro | 8 S | Não informada | Precisa ser testada e tratada |
+| Água potável | 1 litro | 18 S | 1 estágio | Pronta para beber |
+| Água filtrada | 1 litro | 22 S | 1 estágio | Pronta para beber |
+| Água mineral preservada | 1 litro | 30 S | 1 estágio | Pronta para beber |
+| Água de poço tratada | 1 litro | 15 S | 1 estágio | Pronta para beber |
+| Água destilada | 1 litro | 35 S | 1 estágio | Pronta para beber |
+| Suco artificial | 500 ml | 28 S | ½ estágio | Pronto para beber |
+| Suco natural | 500 ml | 45 S | ½ estágio | Pronto para beber |
+| Leite sintético | 500 ml | 32 S | ½ estágio | Pronto para beber |
+| Bebida proteica líquida | 500 ml | 75 S | ½ estágio | Pronta para beber |
+| Água enriquecida com minerais | 1 litro | 45 S | 1 estágio | Pronta para beber |
+| Bebida nutritiva de laboratório | 500 ml | 85 S | ½ estágio | Pronta para beber |
+| Água purificada por nanofiltros | 1 litro | 65 S | 1 estágio | Pronta para beber |
+| Solução de hidratação emergencial | 500 ml | 90 S | 1 estágio | Pronta para beber |
+| Bebida de conservação militar | 500 ml | 110 S | 2 estágios | Pronta para beber |
+| Seiva purificada | 500 ml | 100 S | 2 estágios | Pronta para beber |
+| Água subterrânea cristalina | 1 litro | 120 S | 2 estágios | Pronta para beber |
+| Bebida regenerativa experimental | 300 ml | 200 S | 3 estágios | Pronta para beber |
+
+**Efeitos adicionais:**
+- **Bebida proteica líquida:** também reduz a Fome em ½ estágio.
+- **Água enriquecida com minerais:** também reduz a Fome em ½ estágio.
+- **Bebida regenerativa experimental:** também reduz a Fome em 1 estágio.
+
+### Atenção às fontes de água
+
+- **Água de rio e água de chuva:** não devem ser consumidas sem filtragem e tratamento.
+- **Água de esgoto:** apresenta risco elevado de intoxicação e não é considerada própria para consumo, mesmo com tratamento comum.
+- **Água de região demoníaca:** exige tratamento especial; a filtragem comum não garante segurança.
+- **Água de reservatório antigo:** precisa ser testada e tratada antes de ser consumida.
+
+---
+
+# 7. Consulta rápida
+
+Antes de comprar ou utilizar um item, confira:
+
+1. **Especialização:** sua classe permite utilizar esse equipamento?
+2. **Preço:** você possui Sucatas suficientes?
+3. **Peso:** o item cabe na capacidade de carga do personagem?
+4. **Efeito:** qual bônus, redução de dano ou benefício ele oferece?
+5. **Conservação:** o item possui resistência ou pode quebrar?
+6. **Consumo:** o equipamento utiliza munição, bateria ou outro recurso?
+7. **Preparo:** alimentos e bebidas precisam de algum tratamento antes do consumo?
+
+Lembre-se: em REPUGNÂNCIA, sobreviver não depende apenas de vencer combates. Administrar recursos, conservar equipamentos e escolher corretamente o que carregar pode ser tão importante quanto a força do personagem.
+
+# ARMAS
+
+As armas são divididas em três categorias: **Simples, Marciais e Pesadas**. Essa classificação determina quais personagens podem utilizá-las de acordo com sua classe e especialização.
+
+Cada arma possui características próprias, como dano, alcance, peso, custo e capacidade de munição.
+
+## Como interpretar as informações
+
+- **Tipo de dano:** indica a natureza do ferimento causado pela arma.
+- **Dano:** quantidade de dano causado quando o ataque acerta.
+- **Alcance:** distância em que a arma pode ser utilizada.
+- **Peso:** peso da arma, contabilizado no inventário.
+- **Custo:** preço de compra em sucatas (S).
+- **Carga:** quantidade de disparos ou utilizações que a arma comporta antes de precisar ser recarregada.
+- **Recarga:** tipo de munição ou recurso necessário para utilizar novamente a arma.
+
+### Tipos de dano
+
+- **(C) Cortante:** provoca cortes e ferimentos por lâminas.
+- **(P) Perfurante:** provoca perfurações e ferimentos por pontas ou projéteis.
+- **(I) Impacto:** provoca danos por golpes, pancadas e colisões.
+- **(E) Energia:** provoca danos por descargas ou disparos energéticos.
+- **(F) Fogo:** provoca queimaduras e danos causados por chamas.
+
+### Tipos de alcance
+
+- **Corpo a corpo:** exige proximidade com o alvo.
+- **Curto:** permite atacar alvos a pequenas distâncias.
+- **Médio:** permite atacar alvos a distâncias intermediárias.
+- **Longo:** permite atacar alvos distantes.
+- **Arremesso:** indica que a arma pode ser lançada contra um alvo.
+- **Cone:** o ataque atinge uma área em formato de cone.
+- **Raio:** o ataque afeta uma área ao redor de um ponto ou alvo.
+
+---
+
+# 1. ARMAS SIMPLES
+
+São armas que não exigem treinamento avançado para serem utilizadas. Incluem objetos improvisados, lâminas pequenas, armas tradicionais e equipamentos de caça.
+
+## 1.1 Armas de combate corpo a corpo
+
+| Arma | Dano | Tipo | Alcance | Peso | Preço |
+|---|---:|---|---|---:|---:|
+| Faca | 1d4 | C / P | Corpo a corpo | 1 kg | 2 S |
+| Estilete | 1d2 | P | Corpo a corpo | 0,5 kg | 1 S |
+| Canivete | 1d4 | C / P | Corpo a corpo / Curto (arremesso) | 0,5 kg | 2 S |
+| Punhal | 1d4 | P / C | Corpo a corpo / Curto (arremesso) | 0,5 kg | 2 S |
+| Facão | 1d8 | C | Corpo a corpo | 1 kg | 4 S |
+| Machado | 1d6 | C / I | Corpo a corpo / Curto (arremesso) | 2 kg | 4 S |
+| Taco | 1d8 | I | Corpo a corpo | 2 kg | 1 S |
+| Bastão metálico | 1d6 | I | Corpo a corpo | 1,5 kg | 3 S |
+| Cassetete | 1d6 | I | Corpo a corpo | 1 kg | 3 S |
+| Soqueira | 1d4 | I | Corpo a corpo | 0,5 kg | 2 S |
+| Pé de cabra | 1d6 | I | Corpo a corpo | 2 kg | 4 S |
+| Martelo | 1d6 | I | Corpo a corpo / Curto (arremesso) | 1,5 kg | 3 S |
+| Chave inglesa | 1d6 | I | Corpo a corpo / Curto (arremesso) | 2 kg | 3 S |
+| Corrente metálica | 1d6 | I | Corpo a corpo | 2 kg | 3 S |
+| Machado de mão | 1d6 | C | Corpo a corpo / Curto (arremesso) | 1,5 kg | 3 S |
+| Adaga | 1d6 | C / P | Corpo a corpo / Curto (arremesso) | 0,5 kg | 4 S |
+| Nunchaku | 1d6 | I | Corpo a corpo | 0,8 kg | 3 S |
+
+## 1.2 Armas simples de distância
+
+| Arma | Dano | Tipo | Alcance | Peso | Preço | Carga | Recarga |
+|---|---:|---|---|---:|---:|---:|---|
+| Arco tradicional | 1d8 | P | Longo | 2 kg | 6 S | 1 | Flechas |
+| Besta pequena | 1d8 | P | Médio | 2 kg | 9 S | 1 | Virotes |
+| Arpão simples | 1d8 | P | Corpo a corpo / Médio (arremesso) | 2 kg | 6 S | — | — |
+| Estilingue | 1d4 | I | Médio | 0,2 kg | 1 S | 1 | Pedras ou esferas |
+| Zarabatana | 1d2 | P | Curto | 0,5 kg | 3 S | 1 | Dardos |
+
+---
+
+# 2. ARMAS MARCIAIS
+
+São armas que exigem treinamento e maior familiaridade com combate. Incluem armas de fogo, armas de lâmina mais elaboradas e equipamentos de combate especializados.
+
+## 2.1 Armas de fogo curtas
+
+| Arma | Dano | Tipo | Alcance | Peso | Preço | Carga | Recarga |
+|---|---:|---|---|---:|---:|---:|---|
+| Pistola 9mm | 1d8 | P | Médio | 1 kg | 15 S | 15 | Munição curta |
+| Pistola .45 | 1d10 | P | Médio | 1,5 kg | 18 S | 10 | Munição curta |
+| Revólver .38 | 1d8 | P | Médio | 1,5 kg | 12 S | 6 | Munição curta |
+| Revólver .357 | 1d10 | P | Médio | 2 kg | 18 S | 6 | Munição curta |
+| Pistola de grande calibre | 1d12 | P | Médio | 2 kg | 25 S | 7 | Munição longa |
+| Revólver pesado | 1d12 | P | Médio | 2,5 kg | 32 S | 5 | Munição pesada |
+
+## 2.2 Armas de fogo longas
+
+| Arma | Dano | Tipo | Alcance | Peso | Preço | Carga | Recarga |
+|---|---:|---|---|---:|---:|---:|---|
+| Submetralhadora | 2d6 | P | Médio | 3 kg | 43 S | 30 | Munição curta |
+| Escopeta | 3d6 | P | Curto | 4 kg | 25 S | 6 | Cartuchos |
+| Espingarda | 1d10 | P | Médio | 3 kg | 18 S | 5 | Cartuchos |
+| Rifle de caça | 1d10 | P | Longo | 3 kg | 25 S | 5 | Munição longa |
+| Carabina | 1d10 | P | Longo | 3 kg | 30 S | 15 | Munição longa |
+| Fuzil de assalto | 1d10 | P | Longo | 4 kg | 55 S | 30 | Munição longa |
+| Fuzil semiautomático | 1d10 | P | Longo | 4 kg | 45 S | 20 | Munição longa |
+| Rifle de longo alcance | 2d8 | P | Longo | 6 kg | 80 S | 5 | Munição longa |
+| Fuzil de precisão | 2d10 | P | Longo | 6 kg | 100 S | 5 | Munição longa |
+
+**Submetralhadora — rajada:** além do dano normal de 2d6, pode realizar disparos em rajada. A regra original indica desvantagem de 1 dado por bala adicional. A quantidade máxima de balas por rajada e a forma exata de aplicar essa desvantagem precisam ser definidas.
+
+## 2.3 Armas de disparo mecânico
+
+| Arma | Dano | Tipo | Alcance | Peso | Preço | Carga | Recarga |
+|---|---:|---|---|---:|---:|---:|---|
+| Arco composto | 1d10 | P | Longo | 2 kg | 12 S | 1 | Flechas |
+| Besta de repetição | 1d10 | P | Médio | 3 kg | 18 S | 10 | Virotes |
+| Besta pesada | 1d12 | P | Longo | 4 kg | 22 S | 1 | Virotes |
+
+## 2.4 Armas brancas marciais
+
+| Arma | Dano | Tipo | Alcance | Peso | Preço |
+|---|---:|---|---|---:|---:|
+| Katana | 1d10 | C / P | Corpo a corpo | 1,5 kg | 12 S |
+| Espada longa | 1d10 | C / P | Corpo a corpo | 2 kg | 10 S |
+| Machado de guerra | 1d12 | C | Corpo a corpo | 3 kg | 8 S |
+| Lança | 1d8 | P | Corpo a corpo / Médio (arremesso) | 2 kg | 4 S |
+| Foice | 1d8 | C | Corpo a corpo | 2 kg | 5 S |
+| Corrente com lâmina | 1d8 | C | Corpo a corpo / Curto | 2 kg | 6 S |
+
+## 2.5 Armas especiais marciais
+
+**Pistola sinalizadora**
+- **Dano:** 1d6
+- **Tipo:** Impacto / Fogo
+- **Alcance:** Curto
+- **Peso:** 1 kg
+- **Preço:** 12 S
+- **Carga:** 1
+- **Recarga:** Sinalizadores
+
+**Escopeta de cano serrado**
+- **Dano:** 3d6
+- **Tipo:** Perfurante
+- **Alcance:** Curto
+- **Peso:** 2,5 kg
+- **Preço:** 22 S
+- **Carga:** 2
+- **Recarga:** Cartuchos
+
+**Motosserra**
+- **Dano:** 2d10
+- **Tipo:** Cortante
+- **Alcance:** Corpo a corpo
+- **Peso:** 5 kg
+- **Preço:** 35 S
+- **Combustível:** 10 usos
+- **Recarga:** Combustível
+
+---
+
+# 3. ARMAS PESADAS
+
+São armas de grande porte, alto poder destrutivo ou funcionamento complexo. Geralmente exigem treinamento específico e podem depender de munições ou fontes de energia especiais.
+
+## 3.1 Metralhadoras e armas de suporte
+
+| Arma | Dano | Tipo | Alcance | Peso | Preço | Carga | Recarga |
+|---|---:|---|---|---:|---:|---:|---|
+| Metralhadora leve | 1d12 | P | Longo | 8 kg | 90 S | 100 | Munição longa |
+| Metralhadora pesada | 2d8 | P | Longo | 12 kg | 140 S | 100 | Munição longa |
+| Metralhadora giratória | 3d12 × 2 | P | Longo (raio) | 20 kg | 270 S | 500 | Munição longa |
+
+## 3.2 Armas de precisão e energia
+
+| Arma | Dano | Tipo | Alcance | Peso | Preço | Carga | Recarga |
+|---|---:|---|---|---:|---:|---:|---|
+| Rifle de energia | 2d12 | P | Longo | 12 kg | 180 S | 10 | Bateria de alto volts |
+| Arma de energia | 2d10 | E | Médio | 3 kg | 180 S | 30 | Bateria de alto volts |
+| Canhão de energia pesado | 3d12 | E | Longo | 14 kg | 300 S | 5 | Bateria de alto volts |
+
+## 3.3 Armas explosivas e lançadores
+
+| Arma | Dano | Tipo | Alcance | Peso | Preço | Carga | Recarga |
+|---|---:|---|---|---:|---:|---:|---|
+| Lançador de granadas | Não informado | I | Médio | 6 kg | 120 S | 5 | Granadas |
+| Lança-foguetes | 4d10 | I | Longo | 8 kg | 150 S | 6 | Foguetes |
+| Lança-mísseis | 5d10 | I | Longo | 8 kg | 250 S | 1 | Mísseis |
+| Canhão | 4d12 | I | Longo (raio) | 5 kg | 300 S | 1 | Munição de canhão |
+
+## 3.4 Armas de fogo e calor
+
+**Lança-chamas**
+- **Dano:** 3d8
+- **Tipo:** Fogo
+- **Alcance:** Curto / Médio (cone)
+- **Peso:** 10 kg
+- **Preço:** 180 S
+- **Carga:** 4 usos
+- **Recarga:** Combustível
+
+---
+
+# 4. REGRAS IMPORTANTES SOBRE ARMAS
+
+## Especialização
+
+A classe do personagem determina quais categorias e tipos de armas ele pode utilizar.
+
+Um personagem que não possua especialização em determinada arma não pode comprá-la normalmente, mesmo que tenha sucatas suficientes.
+
+Caso consiga uma arma durante a aventura e tente utilizá-la sem possuir a especialização necessária, sofrerá:
+
+- Desvantagem nos testes realizados com a arma.
+- Penalidade de -5 nos testes feitos com ela.
+
+## Armas superiores
+
+Armas superiores possuem qualidade e desempenho acima dos modelos comuns. Elas aumentam o dano causado em **+1 dado do mesmo tipo**.
+
+Exemplo:
+- Arma comum: 2d6 de dano.
+- Arma superior: 3d6 de dano.
+
+Nem todos os equipamentos podem receber melhorias. Munições, cartuchos, combustíveis e baterias não podem ser aprimorados, exceto quando a classe do personagem permitir.
+
+## Munição e recarga
+
+Cada arma utiliza um tipo específico de munição. Antes de realizar um disparo, confira se ainda existe carga disponível.
+
+Quando a carga acaba, a arma precisa ser recarregada com o recurso indicado em sua descrição.
+
+Armas que utilizam combustível ou baterias seguem suas próprias regras de consumo.
+
+---
+
+# 5. INFORMAÇÕES QUE PRECISAM SER DEFINIDAS
+
+Algumas armas possuem informações incompletas ou regras que ainda precisam de padronização:
+
+1. **Lançador de granadas:** o dano não foi informado. Também falta definir se utiliza granadas comuns ou um tipo específico de munição.
+2. **Munição pesada:** aparece como recarga do revólver pesado, mas ainda não possui uma descrição de preço, quantidade e peso na lista de munições.
+3. **Pistola de grande calibre:** utiliza munição longa, enquanto outras pistolas utilizam munição curta. Vale confirmar se essa diferença é intencional.
+4. **Pistola sinalizadora:** o dano está indicado como impacto/fogo. É necessário definir se o dano pode ser escolhido ou se os dois tipos são aplicados.
+5. **Metralhadora giratória:** o dano 3d12 × 2 precisa de uma explicação para indicar como os dois resultados são aplicados.
+6. **Rajada da submetralhadora:** falta definir o limite de disparos adicionais e como funciona a penalidade de dados.
+7. **Armas pesadas:** vale definir se todas exigem algum requisito de Força, treinamento ou apoio para serem utilizadas.
+8. **Alcance em metros:** os alcances Curto, Médio e Longo precisam ter distâncias fixas para evitar interpretações diferentes durante o combate.
+
+

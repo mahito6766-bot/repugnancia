@@ -1,0 +1,1 @@
+Fonte opcional: BlackFlag.ttf. Instale nesta pasta para utilizar a tipografia personalizada.
