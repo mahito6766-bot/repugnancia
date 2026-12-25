@@ -176,7 +176,7 @@ export const CATALOG = {
     },
     {
       "name": "Caçador de Sussurros",
-      "description": "Uma vez por sessão, pode pedir ao Mestre um detalhe escondido do ambiente."
+      "description": "Você percebe detalhes que ninguém mais nota. Uma vez por sessão, pode pedir ao mestre uma pista ou detalhe escondido do ambiente. O mestre deve revelar algo útil, mas não necessariamente a solução completa do problema."
     },
     {
       "name": "Leitura Fria",
@@ -212,7 +212,7 @@ export const CATALOG = {
     },
     {
       "name": "Som do Vazio",
-      "description": "Após permanecer calado por uma rodada, recebe +2 no próximo teste de Intimidação ou Persuasão."
+      "description": "Seu silêncio cria tensão. Se permanecer uma rodada inteira sem falar, recebe +2 no próximo teste de Intimidação ou Persuasão."
     },
     {
       "name": "Ágil como um Felino",
@@ -284,11 +284,11 @@ export const CATALOG = {
     },
     {
       "name": "Colecionador de Cicatrizes",
-      "description": "Após sobreviver 3 vezes ao estado Debilitado, recebe +1 permanente em resistência a dano."
+      "description": "Seu corpo aprende com cada quase-morte. Sempre que sobreviver ao estado Debilitado ou Morrendo, ganha 1 marca. Ao acumular 3 marcas, recebe +1 em testes de Fortitude permanentemente (limite = nível)."
     },
     {
       "name": "Aposta com a Morte",
-      "description": "Uma vez por sessão, ao sofrer ataque que causaria estado Morrendo, role 1d6: com 6, fica Debilitado em vez disso."
+      "description": "Você desafia o destino. Quando sofreria um ataque que o deixaria em estado Morrendo, pode rolar 1d6. 6: o ataque te deixa Debilitado. 1–5: o ataque acontece normalmente. Usável 1 vez por sessão."
     },
     {
       "name": "Milagre",
