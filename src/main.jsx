@@ -145,14 +145,12 @@ function App(){
   function patch(path,value){setDraft(prev=>{const next={...prev};const parts=path.split('.');let obj=next;for(let i=0;i<parts.length-1;i++)obj[parts[i]]={...obj[parts[i]]},obj=obj[parts[i]];const k=parts.at(-1);if(parts[0]==='status'&&parts.length===2&&['df','hpMax','peMax','pmMax','temperature','carryBonus'].includes(k))value=Number(value)-(Number(effectiveSheet(prev).status[k]||0)-Number(prev.status[k]||0));obj[k]=value;return next})}
   async function saveSheet(){setBusy(true);try{if(localMode){storeLocal(rawDraft);setMessage('Ficha salva neste navegador.');return true;}const {error}=await supabase.rpc('rpg_save',{p_id:active,p_password:sheetPassword,p_data:rawDraft});if(error)throw error;await loadSheets();setMessage('Ficha salva com sucesso.');return true}catch(e){setMessage(e.message);return false}finally{setBusy(false)}}
   async function deleteSheet(id){
-    const entry=active===id?rawDraft:sheets.find(x=>x.id===id);
+    const entry=sheets.find(x=>x.id===id);
     const name=String(entry?.name||'').trim()||'Sem nome';
     const typed=window.prompt(`Para excluir definitivamente, escreva o nome do personagem: ${name}`);
     if(typed===null)return;
     if(typed.trim()!==name){alert('O nome não corresponde. A ficha não foi excluída.');return;}
-    const password=active===id&&sheetPassword?sheetPassword:await askPassword('Senha da ficha para excluir');
-    if(!password)return;
-    const {error}=await supabase.rpc('rpg_delete',{p_id:id,p_password:password});
+    const {error}=await supabase.rpc('rpg_delete_by_name',{p_id:id,p_name:typed.trim()});
     if(error){alert(error.message);return;}
     if(active===id){setActive(null);setDraft(blank());setSheetPassword('');}
     await loadSheets();setMessage('Ficha excluída.');
