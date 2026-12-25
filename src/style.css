@@ -607,3 +607,4 @@ dialog{background:#181119;color:#f4c5d9;border:1px solid #e66a9e;border-radius:1
  .sheet-grid{grid-template-columns:minmax(0,1fr)}.sheet-card{min-width:0}.record-modal-body{overflow-wrap:anywhere}
  .crop-modal{max-height:90dvh}.session-filter{flex-wrap:wrap}.session-filter>input{min-width:0;flex:1 1 150px}
 }
+.implant-energy{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:12px;margin:8px 0;border:1px solid #74435e;border-radius:10px}.implant-energy b{flex:1 1 150px}.implant-energy .field{max-width:120px}.feature-content .catalog-entry p{white-space:pre-line}.feature-content .catalog-entry button{margin:8px}.feature-content .record-description{white-space:pre-wrap}@media(max-width:600px){.implant-energy .field{max-width:none;flex:1}.implant-energy button{width:100%}}
