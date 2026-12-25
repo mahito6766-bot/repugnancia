@@ -579,3 +579,31 @@ dialog{background:#181119;color:#f4c5d9;border:1px solid #e66a9e;border-radius:1
 /* Retrato quadrado na lista; circular apenas dentro da ficha. */
 .sheet-grid .card-art>img,.sheet-grid .card-art>.cropped-image,.sheet-grid .card-art>.portrait-empty{border-radius:0;clip-path:none;aspect-ratio:1;flex-shrink:0}
 .sheet-dashboard .portrait-wrap,.sheet-dashboard .portrait-wrap>.cropped-image,.sheet-dashboard .portrait-wrap>img,.sheet-dashboard .portrait-wrap>.portrait-empty{border-radius:50%;overflow:hidden}
+
+/* Edição numérica e interface de toque */
+.numeric-input{font-variant-numeric:tabular-nums;min-width:0;max-width:100%;touch-action:manipulation}
+.numeric-input:focus{outline:2px solid #f49ac1;outline-offset:1px}
+@media screen and (max-width:760px){
+ body{min-width:0}.app-shell,.editor-main,.character-aside,.tab-content,.section{min-width:0;max-width:100%}
+ .editor-layout.sheet-dashboard{width:100%;padding:0 10px 24px;gap:14px}
+ .sheet-dashboard .character-aside{display:block;width:100%;overflow:visible;position:static}
+ .sheet-dashboard .character-identity{grid-template-columns:88px minmax(0,1fr);padding:10px}
+ .sheet-dashboard .portrait-wrap{width:80px;height:80px}
+ .editor-head,.editor-actions,.top-actions,.library-heading{flex-wrap:wrap;gap:8px}
+ .topbar{position:static;height:auto;min-height:60px;padding:8px 10px;gap:6px}
+ .sheet-dashboard .tabbar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+ .sheet-dashboard .tabbar button{min-width:0;min-height:44px;padding:8px 3px;white-space:normal;font-size:12px}
+ .sheet-dashboard .form-grid,.sheet-dashboard .form-grid.two,.sheet-dashboard .form-grid.three,.sheet-dashboard .status-base-grid,.sheet-dashboard .status-overview,.sheet-dashboard .ability-columns,.sheet-dashboard .resource-grid,.sheet-dashboard .ability-limit-grid{grid-template-columns:minmax(0,1fr)}
+ .sheet-dashboard .section{padding:10px;overflow-wrap:anywhere}
+ .sheet-dashboard input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]),.sheet-dashboard select,.sheet-dashboard textarea,.record-modal-body input,.record-modal-body select,.record-modal-body textarea{font-size:16px;min-height:44px;max-width:100%}
+ .sheet-dashboard .attribute-mark input{width:52px;min-height:44px;font-size:18px;padding:3px}
+ .sheet-dashboard .attribute-mark{min-width:58px;padding:3px}
+ .sheet-dashboard .quick-edit{max-width:110px;min-width:0}.sheet-dashboard .quick-edit input{width:100%;min-width:0;padding:2px}
+ .sheet-dashboard .resource-stepper button,.sheet-dashboard .determination-box button,.icon-btn,.editor-actions button{min-height:44px;min-width:44px;touch-action:manipulation}
+ .sheet-dashboard .skill-row-modified{grid-template-columns:minmax(0,1fr) minmax(75px,1fr);gap:8px}
+ .sheet-dashboard .skill-row-modified .skill-name-cell{grid-column:1/-1}.sheet-dashboard .skill-row-modified label{grid-column:auto;min-width:0;display:flex;flex-direction:column;align-items:stretch}
+ .sheet-dashboard .accordion-summary{min-height:52px;gap:8px}.sheet-dashboard .selection-toggle{min-height:36px;display:inline-flex;align-items:center}
+ .sheet-dashboard .bonus-row{display:grid;grid-template-columns:minmax(0,1fr) 65px 44px;gap:5px}
+ .sheet-grid{grid-template-columns:minmax(0,1fr)}.sheet-card{min-width:0}.record-modal-body{overflow-wrap:anywhere}
+ .crop-modal{max-height:90dvh}.session-filter{flex-wrap:wrap}.session-filter>input{min-width:0;flex:1 1 150px}
+}
